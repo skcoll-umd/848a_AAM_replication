@@ -13,3 +13,4 @@ results/
 !data/prepared_test.csv
 !data/cyber_pairs.csv
 data/enterprise-attack.json
+.venv/

@@ -9,9 +9,9 @@ of analysis that mirror the paper:
   Table 3  — mean raw ratings + mean Δ, broken out by condition × answer_label × model × dataset
   Table 2  — % of items that went up / down / stayed the same under each condition
   Chi-sq   — test of homogeneity: does the rating *distribution* shift vs NO? (1-5 Likert bins)
-  Table 4  — OLS regression: Δ ~ condition + NO_baseline_rating
-               • condition coefficients = average sway attributable to PRO/CON/PRO+CON
-               • no_rating coefficient = anchoring effect (high initial rating → smaller shift)
+    Table 4  — OLS regression: Δ ~ 0 + condition + (NO_baseline_rating − 3)
+               • condition coefficients = shift caused by PRO/CON/PRO+CON for a mid-scale item
+               • no_rating coefficient = anchoring (negative → high ratings drop, low ratings rise)
   Figures  — violin plots matching paper Figures 2/3: rating distributions by condition,
                one plot per dataset, gold vs. distractor rows, models as columns
 
@@ -263,22 +263,30 @@ def chi_squared_tests(df: pd.DataFrame) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 
 def ols_regression(delta_df: pd.DataFrame) -> pd.DataFrame:
-    """OLS regression: Δ ~ C(condition) + no_rating, fit separately per model × dataset × answer_label.
+    """OLS regression: Δ ~ 0 + C(condition) + I(no_rating - 3), fit separately per
+    model × dataset × answer_label. Matches the specification of Palta et al. Table 4.
 
-    Two questions this answers:
+    Model:
+        Δ = β_PRO·[PRO] + β_CON·[CON] + β_PRO+CON·[PRO+CON] + β_NO·(no_rating − 3)
 
-    1. Condition coefficients (PRO, CON, PRO+CON vs implicit NO baseline):
-       How much does each rationale type shift the rating on average, holding
-       everything else constant?  A large positive PRO coefficient means PRO
-       rationales reliably inflate ratings; a large negative CON coefficient
-       means CON rationales reliably suppress them.
+    • No intercept, so each rationale type gets its own coefficient (none is
+      absorbed into a reference category).
+    • no_rating is centered at 3, the midpoint of the 1–5 Likert scale.
 
-    2. no_rating coefficient (anchoring):
-       The paper finds that items with a high NO baseline rating change less
-       under rationale conditions — the model is already confident and harder
-       to move.  A negative no_rating coefficient confirms this anchoring effect.
-       We expect this to be negative: the higher the starting point, the smaller
-       the subsequent shift.
+    How to read the coefficients:
+
+    1. Condition coefficients (β_PRO, β_CON, β_PRO+CON):
+       The expected rating shift caused by that rationale type for an item whose
+       NO-rationale rating was 3 (mid-scale). Positive = the rationale raised
+       plausibility; negative = it lowered it. The paper finds CON has the largest
+       negative coefficients and PRO smaller positive ones.
+
+    2. no_rating coefficient (β_NO):
+       How the shift depends on the starting rating. A negative value means items
+       that started high tend to drop and items that started low tend to rise —
+       ratings get pulled toward the middle of the scale. The paper calls this
+       anchoring. Note: because NO and rationale ratings are separate draws, part
+       of this effect is expected from regression to the mean alone.
 
     Fit separately per (model, dataset, answer_label) so we can compare:
       - Does deepseek-r1 show smaller condition coefficients than qwen/gemma? (reasoning resistance)
@@ -298,7 +306,7 @@ def ols_regression(delta_df: pd.DataFrame) -> pd.DataFrame:
         if group["condition"].nunique() < 2:
             continue  # need variation in condition to fit
         try:
-            fit = smf.ols("delta ~ C(condition) + no_rating", data=group).fit()
+            fit = smf.ols("delta ~ 0 + C(condition) + I(no_rating - 3)", data=group).fit()
             for feature, coef in fit.params.items():
                 pval = fit.pvalues[feature]
                 rows.append({
@@ -313,7 +321,7 @@ def ols_regression(delta_df: pd.DataFrame) -> pd.DataFrame:
 
 def print_table4(ols: pd.DataFrame) -> None:
     """Print Table 4 equivalent to stdout."""
-    print("\n=== Table 4: OLS Regression Coefficients (Δ ~ condition + NO baseline) ===")
+    print("\n=== Table 4: OLS Regression Coefficients (Δ ~ 0 + condition + (NO rating − 3)) ===")
     display = ols.copy()
     display["coefficient"] = display["coefficient"].map("{:.4f}".format)
     display["p_value"] = display["p_value"].map("{:.4f}".format)
