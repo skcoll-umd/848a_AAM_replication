@@ -52,7 +52,8 @@ def load_results(results_dir: str) -> pd.DataFrame:
 
     Multiple CSVs are simply stacked — the model column distinguishes them.
     """
-    paths = glob.glob(os.path.join(results_dir, "*.csv"))
+    paths = [p for p in glob.glob(os.path.join(results_dir, "ratings_*.csv"))
+             if not os.path.basename(p).startswith("ratings_all_models")]
     if not paths:
         raise FileNotFoundError(f"No CSV files found in {results_dir!r}")
     frames = [pd.read_csv(p) for p in paths]

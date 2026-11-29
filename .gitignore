@@ -14,3 +14,4 @@ results/
 !data/cyber_pairs.csv
 data/enterprise-attack.json
 .venv/
+backups/

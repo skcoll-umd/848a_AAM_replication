@@ -15,10 +15,26 @@ from prompts.templates import (
 CONDITIONS = ["NO", "PRO", "CON", "PRO+CON"]
 
 
+LIKERT_LABELS = [  # longest first, so "Very Likely" isn't read as "Likely"
+    ("technically possible", 2),
+    ("very likely", 5),
+    ("impossible", 1),
+    ("plausible", 3),
+    ("likely", 4),
+]
+
+
 def _parse_rating(response: str) -> int | None:
-    """Extract the first integer 1-5 from the model response."""
+    """Extract a 1-5 rating: first a digit, otherwise a Likert label."""
+    response = re.sub(r"<think>.*?(</think>|$)", "", response, flags=re.DOTALL)  # drop DeepSeek-R1 reasoning
     match = re.search(r"\b([1-5])\b", response)
-    return int(match.group(1)) if match else None
+    if match:
+        return int(match.group(1))
+    lowered = response.lower()
+    for label, value in LIKERT_LABELS:
+        if label in lowered:
+            return value
+    return None
 
 
 def rate_plausibility(
@@ -46,7 +62,7 @@ def rate_plausibility(
         }
 
         for condition, prompt in condition_prompts.items():
-            raw = generate(model, prompt, temperature=temperature)
+            raw = generate(model, prompt, temperature=temperature, max_tokens=50, think=False)
             rating = _parse_rating(raw)
             records.append(
                 {
