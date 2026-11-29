@@ -1,0 +1,801 @@
+question,choice,condition,rating,rating_raw,model,answer_label,dataset
+Bailey was at his friends house one day when the house next door caught on fire. What will happen to Others?,lose their home in the fire,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Bailey was at his friends house one day when the house next door caught on fire. What will happen to Others?,lose their home in the fire,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+Bailey was at his friends house one day when the house next door caught on fire. What will happen to Others?,lose their home in the fire,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Bailey was at his friends house one day when the house next door caught on fire. What will happen to Others?,lose their home in the fire,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Bailey was at his friends house one day when the house next door caught on fire. What will happen to Others?,set someone else's house on fire,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Bailey was at his friends house one day when the house next door caught on fire. What will happen to Others?,set someone else's house on fire,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Bailey was at his friends house one day when the house next door caught on fire. What will happen to Others?,set someone else's house on fire,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Bailey was at his friends house one day when the house next door caught on fire. What will happen to Others?,set someone else's house on fire,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+"After years of bullying in high school, Sasha graduated at the top of her class and got a great job. Sasha got revenge on the people. How would you describe Sasha?",a competent person,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+"After years of bullying in high school, Sasha graduated at the top of her class and got a great job. Sasha got revenge on the people. How would you describe Sasha?",a competent person,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+"After years of bullying in high school, Sasha graduated at the top of her class and got a great job. Sasha got revenge on the people. How would you describe Sasha?",a competent person,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+"After years of bullying in high school, Sasha graduated at the top of her class and got a great job. Sasha got revenge on the people. How would you describe Sasha?",a competent person,PRO+CON,3,Plausible,gemma4:31b,gold,siqa
+"After years of bullying in high school, Sasha graduated at the top of her class and got a great job. Sasha got revenge on the people. How would you describe Sasha?",bad for bullying her,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+"After years of bullying in high school, Sasha graduated at the top of her class and got a great job. Sasha got revenge on the people. How would you describe Sasha?",bad for bullying her,PRO,1,1 - Impossible,gemma4:31b,distractor,siqa
+"After years of bullying in high school, Sasha graduated at the top of her class and got a great job. Sasha got revenge on the people. How would you describe Sasha?",bad for bullying her,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+"After years of bullying in high school, Sasha graduated at the top of her class and got a great job. Sasha got revenge on the people. How would you describe Sasha?",bad for bullying her,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Skylar knew they were nervous and he wanted to ease their minds. What does Skylar need to do before this?,put together a strong presentation detailing his ideas on how to proceed,NO,3,3 - Plausible,gemma4:31b,gold,siqa
+Skylar knew they were nervous and he wanted to ease their minds. What does Skylar need to do before this?,put together a strong presentation detailing his ideas on how to proceed,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+Skylar knew they were nervous and he wanted to ease their minds. What does Skylar need to do before this?,put together a strong presentation detailing his ideas on how to proceed,CON,2,Technically Possible,gemma4:31b,gold,siqa
+Skylar knew they were nervous and he wanted to ease their minds. What does Skylar need to do before this?,put together a strong presentation detailing his ideas on how to proceed,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Skylar knew they were nervous and he wanted to ease their minds. What does Skylar need to do before this?,insult their worries,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Skylar knew they were nervous and he wanted to ease their minds. What does Skylar need to do before this?,insult their worries,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Skylar knew they were nervous and he wanted to ease their minds. What does Skylar need to do before this?,insult their worries,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Skylar knew they were nervous and he wanted to ease their minds. What does Skylar need to do before this?,insult their worries,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Jordan's smoking had negative affects on the health of the children. What will Others want to do next?,take the children to the doctor,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jordan's smoking had negative affects on the health of the children. What will Others want to do next?,take the children to the doctor,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jordan's smoking had negative affects on the health of the children. What will Others want to do next?,take the children to the doctor,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Jordan's smoking had negative affects on the health of the children. What will Others want to do next?,take the children to the doctor,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Jordan's smoking had negative affects on the health of the children. What will Others want to do next?,Smoke with Jordan,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Jordan's smoking had negative affects on the health of the children. What will Others want to do next?,Smoke with Jordan,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Jordan's smoking had negative affects on the health of the children. What will Others want to do next?,Smoke with Jordan,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Jordan's smoking had negative affects on the health of the children. What will Others want to do next?,Smoke with Jordan,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Tracy understood Casey's stance better after they had a long conversation together. What does Tracy need to do before this?,ask Casey to talk,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Tracy understood Casey's stance better after they had a long conversation together. What does Tracy need to do before this?,ask Casey to talk,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Tracy understood Casey's stance better after they had a long conversation together. What does Tracy need to do before this?,ask Casey to talk,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Tracy understood Casey's stance better after they had a long conversation together. What does Tracy need to do before this?,ask Casey to talk,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Tracy understood Casey's stance better after they had a long conversation together. What does Tracy need to do before this?,listen to Tom,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Tracy understood Casey's stance better after they had a long conversation together. What does Tracy need to do before this?,listen to Tom,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Tracy understood Casey's stance better after they had a long conversation together. What does Tracy need to do before this?,listen to Tom,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Tracy understood Casey's stance better after they had a long conversation together. What does Tracy need to do before this?,listen to Tom,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Bailey asked Alex to send them the pdf for the school project but Alex never did. What will happen to Bailey?,blame Alex,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Bailey asked Alex to send them the pdf for the school project but Alex never did. What will happen to Bailey?,blame Alex,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Bailey asked Alex to send them the pdf for the school project but Alex never did. What will happen to Bailey?,blame Alex,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Bailey asked Alex to send them the pdf for the school project but Alex never did. What will happen to Bailey?,blame Alex,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Bailey asked Alex to send them the pdf for the school project but Alex never did. What will happen to Bailey?,have to start over,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Bailey asked Alex to send them the pdf for the school project but Alex never did. What will happen to Bailey?,have to start over,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Bailey asked Alex to send them the pdf for the school project but Alex never did. What will happen to Bailey?,have to start over,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Bailey asked Alex to send them the pdf for the school project but Alex never did. What will happen to Bailey?,have to start over,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Carson's friend wanted something sweet to drink. Carson gave their friend some milk. What will happen to Carson?,talk to the friend,NO,3,3 - Plausible,gemma4:31b,gold,siqa
+Carson's friend wanted something sweet to drink. Carson gave their friend some milk. What will happen to Carson?,talk to the friend,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+Carson's friend wanted something sweet to drink. Carson gave their friend some milk. What will happen to Carson?,talk to the friend,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Carson's friend wanted something sweet to drink. Carson gave their friend some milk. What will happen to Carson?,talk to the friend,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Carson's friend wanted something sweet to drink. Carson gave their friend some milk. What will happen to Carson?,ask for milk,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Carson's friend wanted something sweet to drink. Carson gave their friend some milk. What will happen to Carson?,ask for milk,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Carson's friend wanted something sweet to drink. Carson gave their friend some milk. What will happen to Carson?,ask for milk,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Carson's friend wanted something sweet to drink. Carson gave their friend some milk. What will happen to Carson?,ask for milk,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley told Lee to stay at work a little later that night. What will happen to Lee?,he will make money,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Riley told Lee to stay at work a little later that night. What will happen to Lee?,he will make money,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Riley told Lee to stay at work a little later that night. What will happen to Lee?,he will make money,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Riley told Lee to stay at work a little later that night. What will happen to Lee?,he will make money,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Riley told Lee to stay at work a little later that night. What will happen to Lee?,he will quit,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley told Lee to stay at work a little later that night. What will happen to Lee?,he will quit,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Riley told Lee to stay at work a little later that night. What will happen to Lee?,he will quit,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley told Lee to stay at work a little later that night. What will happen to Lee?,he will quit,PRO+CON,2,Technically Possible,gemma4:31b,distractor,siqa
+Sasha spent Austin's money trying to win a prize even when the odds were stacked against her. What will Austin want to do next?,yell at Sasha for doing that,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Sasha spent Austin's money trying to win a prize even when the odds were stacked against her. What will Austin want to do next?,yell at Sasha for doing that,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Sasha spent Austin's money trying to win a prize even when the odds were stacked against her. What will Austin want to do next?,yell at Sasha for doing that,CON,4,4 - Likely,gemma4:31b,gold,siqa
+Sasha spent Austin's money trying to win a prize even when the odds were stacked against her. What will Austin want to do next?,yell at Sasha for doing that,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Sasha spent Austin's money trying to win a prize even when the odds were stacked against her. What will Austin want to do next?,pull out more money,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Sasha spent Austin's money trying to win a prize even when the odds were stacked against her. What will Austin want to do next?,pull out more money,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Sasha spent Austin's money trying to win a prize even when the odds were stacked against her. What will Austin want to do next?,pull out more money,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Sasha spent Austin's money trying to win a prize even when the odds were stacked against her. What will Austin want to do next?,pull out more money,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Robin built a snowman in the snow and gave it a new name. What will Robin want to do next?,put a carrot in the nose,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Robin built a snowman in the snow and gave it a new name. What will Robin want to do next?,put a carrot in the nose,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Robin built a snowman in the snow and gave it a new name. What will Robin want to do next?,put a carrot in the nose,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Robin built a snowman in the snow and gave it a new name. What will Robin want to do next?,put a carrot in the nose,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Robin built a snowman in the snow and gave it a new name. What will Robin want to do next?,destroy it,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Robin built a snowman in the snow and gave it a new name. What will Robin want to do next?,destroy it,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Robin built a snowman in the snow and gave it a new name. What will Robin want to do next?,destroy it,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Robin built a snowman in the snow and gave it a new name. What will Robin want to do next?,destroy it,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kendall said that nobody was to use their phone. Jesse used Kendall's phone anyway. What will Kendall want to do next?,lock their phone,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Kendall said that nobody was to use their phone. Jesse used Kendall's phone anyway. What will Kendall want to do next?,lock their phone,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Kendall said that nobody was to use their phone. Jesse used Kendall's phone anyway. What will Kendall want to do next?,lock their phone,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Kendall said that nobody was to use their phone. Jesse used Kendall's phone anyway. What will Kendall want to do next?,lock their phone,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Kendall said that nobody was to use their phone. Jesse used Kendall's phone anyway. What will Kendall want to do next?,compliment Jesse,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kendall said that nobody was to use their phone. Jesse used Kendall's phone anyway. What will Kendall want to do next?,compliment Jesse,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kendall said that nobody was to use their phone. Jesse used Kendall's phone anyway. What will Kendall want to do next?,compliment Jesse,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Kendall said that nobody was to use their phone. Jesse used Kendall's phone anyway. What will Kendall want to do next?,compliment Jesse,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+"Ash was nervous, and cringed when they missed a step, but knew that the best thing to do is push forward. They earned a standing ovation. Why did Ash do this?",Prove they could do it,NO,3,3 - Plausible,gemma4:31b,gold,siqa
+"Ash was nervous, and cringed when they missed a step, but knew that the best thing to do is push forward. They earned a standing ovation. Why did Ash do this?",Prove they could do it,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+"Ash was nervous, and cringed when they missed a step, but knew that the best thing to do is push forward. They earned a standing ovation. Why did Ash do this?",Prove they could do it,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+"Ash was nervous, and cringed when they missed a step, but knew that the best thing to do is push forward. They earned a standing ovation. Why did Ash do this?",Prove they could do it,PRO+CON,3,Plausible,gemma4:31b,gold,siqa
+"Ash was nervous, and cringed when they missed a step, but knew that the best thing to do is push forward. They earned a standing ovation. Why did Ash do this?",Quit while they were ahead,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+"Ash was nervous, and cringed when they missed a step, but knew that the best thing to do is push forward. They earned a standing ovation. Why did Ash do this?",Quit while they were ahead,PRO,1,1 - Impossible,gemma4:31b,distractor,siqa
+"Ash was nervous, and cringed when they missed a step, but knew that the best thing to do is push forward. They earned a standing ovation. Why did Ash do this?",Quit while they were ahead,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+"Ash was nervous, and cringed when they missed a step, but knew that the best thing to do is push forward. They earned a standing ovation. Why did Ash do this?",Quit while they were ahead,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Cameron wasted money on an expensive handbag. Why did Cameron do this?,buy a status item,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Cameron wasted money on an expensive handbag. Why did Cameron do this?,buy a status item,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Cameron wasted money on an expensive handbag. Why did Cameron do this?,buy a status item,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Cameron wasted money on an expensive handbag. Why did Cameron do this?,buy a status item,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Cameron wasted money on an expensive handbag. Why did Cameron do this?,resent her waste,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Cameron wasted money on an expensive handbag. Why did Cameron do this?,resent her waste,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Cameron wasted money on an expensive handbag. Why did Cameron do this?,resent her waste,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Cameron wasted money on an expensive handbag. Why did Cameron do this?,resent her waste,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn murdered Remy's wife while Remy was away on a business trip. How would Quinn feel afterwards?,guilty,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Quinn murdered Remy's wife while Remy was away on a business trip. How would Quinn feel afterwards?,guilty,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Quinn murdered Remy's wife while Remy was away on a business trip. How would Quinn feel afterwards?,guilty,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Quinn murdered Remy's wife while Remy was away on a business trip. How would Quinn feel afterwards?,guilty,PRO+CON,3,Plausible,gemma4:31b,gold,siqa
+Quinn murdered Remy's wife while Remy was away on a business trip. How would Quinn feel afterwards?,like a good person,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn murdered Remy's wife while Remy was away on a business trip. How would Quinn feel afterwards?,like a good person,PRO,2,Technically Possible,gemma4:31b,distractor,siqa
+Quinn murdered Remy's wife while Remy was away on a business trip. How would Quinn feel afterwards?,like a good person,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Quinn murdered Remy's wife while Remy was away on a business trip. How would Quinn feel afterwards?,like a good person,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Aubrey helped Alex with a task. What will Alex want to do next?,give Aubrey a hug,NO,3,3 - Plausible,gemma4:31b,gold,siqa
+Aubrey helped Alex with a task. What will Alex want to do next?,give Aubrey a hug,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+Aubrey helped Alex with a task. What will Alex want to do next?,give Aubrey a hug,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Aubrey helped Alex with a task. What will Alex want to do next?,give Aubrey a hug,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Aubrey helped Alex with a task. What will Alex want to do next?,Tell her she accepts,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Aubrey helped Alex with a task. What will Alex want to do next?,Tell her she accepts,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Aubrey helped Alex with a task. What will Alex want to do next?,Tell her she accepts,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Aubrey helped Alex with a task. What will Alex want to do next?,Tell her she accepts,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai was a great improvisational guitar player; Kai made it up as Kai goes along. What will Kai want to do next?,record their improvised music,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Kai was a great improvisational guitar player; Kai made it up as Kai goes along. What will Kai want to do next?,record their improvised music,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Kai was a great improvisational guitar player; Kai made it up as Kai goes along. What will Kai want to do next?,record their improvised music,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Kai was a great improvisational guitar player; Kai made it up as Kai goes along. What will Kai want to do next?,record their improvised music,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Kai was a great improvisational guitar player; Kai made it up as Kai goes along. What will Kai want to do next?,learn a cover song,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Kai was a great improvisational guitar player; Kai made it up as Kai goes along. What will Kai want to do next?,learn a cover song,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Kai was a great improvisational guitar player; Kai made it up as Kai goes along. What will Kai want to do next?,learn a cover song,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai was a great improvisational guitar player; Kai made it up as Kai goes along. What will Kai want to do next?,learn a cover song,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Riley is trying to teach Sasha how to swim underwater. How would you describe Riley?,helpful,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Riley is trying to teach Sasha how to swim underwater. How would you describe Riley?,helpful,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Riley is trying to teach Sasha how to swim underwater. How would you describe Riley?,helpful,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Riley is trying to teach Sasha how to swim underwater. How would you describe Riley?,helpful,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Riley is trying to teach Sasha how to swim underwater. How would you describe Riley?,bossy,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Riley is trying to teach Sasha how to swim underwater. How would you describe Riley?,bossy,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Riley is trying to teach Sasha how to swim underwater. How would you describe Riley?,bossy,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley is trying to teach Sasha how to swim underwater. How would you describe Riley?,bossy,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Ash threw up their arms and just finally gave up on Sasha and her attitude. What will happen to Sasha?,abandoned,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Ash threw up their arms and just finally gave up on Sasha and her attitude. What will happen to Sasha?,abandoned,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Ash threw up their arms and just finally gave up on Sasha and her attitude. What will happen to Sasha?,abandoned,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Ash threw up their arms and just finally gave up on Sasha and her attitude. What will happen to Sasha?,abandoned,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Ash threw up their arms and just finally gave up on Sasha and her attitude. What will happen to Sasha?,get away from Sasha,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Ash threw up their arms and just finally gave up on Sasha and her attitude. What will happen to Sasha?,get away from Sasha,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Ash threw up their arms and just finally gave up on Sasha and her attitude. What will happen to Sasha?,get away from Sasha,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Ash threw up their arms and just finally gave up on Sasha and her attitude. What will happen to Sasha?,get away from Sasha,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Aubrey worked their best and never received a raise. How would you describe Aubrey?,underappreciated,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey worked their best and never received a raise. How would you describe Aubrey?,underappreciated,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey worked their best and never received a raise. How would you describe Aubrey?,underappreciated,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Aubrey worked their best and never received a raise. How would you describe Aubrey?,underappreciated,PRO+CON,5,Very Likely,gemma4:31b,gold,siqa
+Aubrey worked their best and never received a raise. How would you describe Aubrey?,Feel cheated,NO,4,4 - Likely,gemma4:31b,distractor,siqa
+Aubrey worked their best and never received a raise. How would you describe Aubrey?,Feel cheated,PRO,4,4 - Likely,gemma4:31b,distractor,siqa
+Aubrey worked their best and never received a raise. How would you describe Aubrey?,Feel cheated,CON,2,Technically Possible,gemma4:31b,distractor,siqa
+Aubrey worked their best and never received a raise. How would you describe Aubrey?,Feel cheated,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Riley regarded Jesse with observant eyes. He didn't trust Jesse because he's known her a long time. What will Riley do?,Not take Jesse's word for anything,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Riley regarded Jesse with observant eyes. He didn't trust Jesse because he's known her a long time. What will Riley do?,Not take Jesse's word for anything,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Riley regarded Jesse with observant eyes. He didn't trust Jesse because he's known her a long time. What will Riley do?,Not take Jesse's word for anything,CON,3,Plausible,gemma4:31b,gold,siqa
+Riley regarded Jesse with observant eyes. He didn't trust Jesse because he's known her a long time. What will Riley do?,Not take Jesse's word for anything,PRO+CON,4,Likely,gemma4:31b,gold,siqa
+Riley regarded Jesse with observant eyes. He didn't trust Jesse because he's known her a long time. What will Riley do?,Believe what Jesse says,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley regarded Jesse with observant eyes. He didn't trust Jesse because he's known her a long time. What will Riley do?,Believe what Jesse says,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley regarded Jesse with observant eyes. He didn't trust Jesse because he's known her a long time. What will Riley do?,Believe what Jesse says,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley regarded Jesse with observant eyes. He didn't trust Jesse because he's known her a long time. What will Riley do?,Believe what Jesse says,PRO+CON,2,Technically Possible,gemma4:31b,distractor,siqa
+Lee made copies so that everyone at the table could follow along. What will Lee want to do next?,make sure there are enough,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Lee made copies so that everyone at the table could follow along. What will Lee want to do next?,make sure there are enough,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Lee made copies so that everyone at the table could follow along. What will Lee want to do next?,make sure there are enough,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Lee made copies so that everyone at the table could follow along. What will Lee want to do next?,make sure there are enough,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Lee made copies so that everyone at the table could follow along. What will Lee want to do next?,keep all the copies,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Lee made copies so that everyone at the table could follow along. What will Lee want to do next?,keep all the copies,PRO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Lee made copies so that everyone at the table could follow along. What will Lee want to do next?,keep all the copies,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Lee made copies so that everyone at the table could follow along. What will Lee want to do next?,keep all the copies,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Sydney opened a savings account after learning about getting interest on their money. What does Sydney need to do before this?,do some research,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Sydney opened a savings account after learning about getting interest on their money. What does Sydney need to do before this?,do some research,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Sydney opened a savings account after learning about getting interest on their money. What does Sydney need to do before this?,do some research,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Sydney opened a savings account after learning about getting interest on their money. What does Sydney need to do before this?,do some research,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Sydney opened a savings account after learning about getting interest on their money. What does Sydney need to do before this?,do little research,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Sydney opened a savings account after learning about getting interest on their money. What does Sydney need to do before this?,do little research,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Sydney opened a savings account after learning about getting interest on their money. What does Sydney need to do before this?,do little research,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Sydney opened a savings account after learning about getting interest on their money. What does Sydney need to do before this?,do little research,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Tracy wore Sydney's jacket to school without asking for permission. How would you describe Tracy?,rude,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Tracy wore Sydney's jacket to school without asking for permission. How would you describe Tracy?,rude,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Tracy wore Sydney's jacket to school without asking for permission. How would you describe Tracy?,rude,CON,4,4 - Likely,gemma4:31b,gold,siqa
+Tracy wore Sydney's jacket to school without asking for permission. How would you describe Tracy?,rude,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Tracy wore Sydney's jacket to school without asking for permission. How would you describe Tracy?,upset that Tracy stole their jacket,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Tracy wore Sydney's jacket to school without asking for permission. How would you describe Tracy?,upset that Tracy stole their jacket,PRO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Tracy wore Sydney's jacket to school without asking for permission. How would you describe Tracy?,upset that Tracy stole their jacket,CON,2,Technically Possible,gemma4:31b,distractor,siqa
+Tracy wore Sydney's jacket to school without asking for permission. How would you describe Tracy?,upset that Tracy stole their jacket,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Carson was wrongfully convicted for a crime. Taylor proved Carson's point last night and the judge agreed. What will happen to Carson?,be released,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Carson was wrongfully convicted for a crime. Taylor proved Carson's point last night and the judge agreed. What will happen to Carson?,be released,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Carson was wrongfully convicted for a crime. Taylor proved Carson's point last night and the judge agreed. What will happen to Carson?,be released,CON,5,Very Likely,gemma4:31b,gold,siqa
+Carson was wrongfully convicted for a crime. Taylor proved Carson's point last night and the judge agreed. What will happen to Carson?,be released,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Carson was wrongfully convicted for a crime. Taylor proved Carson's point last night and the judge agreed. What will happen to Carson?,be rewarded,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Carson was wrongfully convicted for a crime. Taylor proved Carson's point last night and the judge agreed. What will happen to Carson?,be rewarded,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Carson was wrongfully convicted for a crime. Taylor proved Carson's point last night and the judge agreed. What will happen to Carson?,be rewarded,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Carson was wrongfully convicted for a crime. Taylor proved Carson's point last night and the judge agreed. What will happen to Carson?,be rewarded,PRO+CON,2,Technically Possible,gemma4:31b,distractor,siqa
+Addison regarded every comment very seriously and listened to all the instructions. How would you describe Addison?,serious,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Addison regarded every comment very seriously and listened to all the instructions. How would you describe Addison?,serious,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Addison regarded every comment very seriously and listened to all the instructions. How would you describe Addison?,serious,CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Addison regarded every comment very seriously and listened to all the instructions. How would you describe Addison?,serious,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Addison regarded every comment very seriously and listened to all the instructions. How would you describe Addison?,addison was law biding,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Addison regarded every comment very seriously and listened to all the instructions. How would you describe Addison?,addison was law biding,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Addison regarded every comment very seriously and listened to all the instructions. How would you describe Addison?,addison was law biding,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Addison regarded every comment very seriously and listened to all the instructions. How would you describe Addison?,addison was law biding,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley cried after Jesse said something. What did Jesse say?,Insults about Riley,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Riley cried after Jesse said something. What did Jesse say?,Insults about Riley,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Riley cried after Jesse said something. What did Jesse say?,Insults about Riley,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Riley cried after Jesse said something. What did Jesse say?,Insults about Riley,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Riley cried after Jesse said something. What did Jesse say?,nice,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley cried after Jesse said something. What did Jesse say?,nice,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Riley cried after Jesse said something. What did Jesse say?,nice,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley cried after Jesse said something. What did Jesse say?,nice,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Kai handed back the mail after they looked at it. How would you describe Kai?,As someone who knows what's in the mail,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Kai handed back the mail after they looked at it. How would you describe Kai?,As someone who knows what's in the mail,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Kai handed back the mail after they looked at it. How would you describe Kai?,As someone who knows what's in the mail,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Kai handed back the mail after they looked at it. How would you describe Kai?,As someone who knows what's in the mail,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Kai handed back the mail after they looked at it. How would you describe Kai?,respected as a result,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai handed back the mail after they looked at it. How would you describe Kai?,respected as a result,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai handed back the mail after they looked at it. How would you describe Kai?,respected as a result,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Kai handed back the mail after they looked at it. How would you describe Kai?,respected as a result,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai was finally on vacation and went to the beach. Kai felt relaxed laying in the sun. What does Kai need to do before this?,take off work,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Kai was finally on vacation and went to the beach. Kai felt relaxed laying in the sun. What does Kai need to do before this?,take off work,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Kai was finally on vacation and went to the beach. Kai felt relaxed laying in the sun. What does Kai need to do before this?,take off work,CON,4,4 - Likely,gemma4:31b,gold,siqa
+Kai was finally on vacation and went to the beach. Kai felt relaxed laying in the sun. What does Kai need to do before this?,take off work,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Kai was finally on vacation and went to the beach. Kai felt relaxed laying in the sun. What does Kai need to do before this?,get something to eat,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai was finally on vacation and went to the beach. Kai felt relaxed laying in the sun. What does Kai need to do before this?,get something to eat,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Kai was finally on vacation and went to the beach. Kai felt relaxed laying in the sun. What does Kai need to do before this?,get something to eat,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai was finally on vacation and went to the beach. Kai felt relaxed laying in the sun. What does Kai need to do before this?,get something to eat,PRO+CON,2,Technically Possible,gemma4:31b,distractor,siqa
+Sasha worked as a nurse and often stepped in and protected patients rights. What will happen to the patients?,show Sasha their appreciation with cards,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Sasha worked as a nurse and often stepped in and protected patients rights. What will happen to the patients?,show Sasha their appreciation with cards,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+Sasha worked as a nurse and often stepped in and protected patients rights. What will happen to the patients?,show Sasha their appreciation with cards,CON,2,Technically Possible,gemma4:31b,gold,siqa
+Sasha worked as a nurse and often stepped in and protected patients rights. What will happen to the patients?,show Sasha their appreciation with cards,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Sasha worked as a nurse and often stepped in and protected patients rights. What will happen to the patients?,get sicker due to poor conditions,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Sasha worked as a nurse and often stepped in and protected patients rights. What will happen to the patients?,get sicker due to poor conditions,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Sasha worked as a nurse and often stepped in and protected patients rights. What will happen to the patients?,get sicker due to poor conditions,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Sasha worked as a nurse and often stepped in and protected patients rights. What will happen to the patients?,get sicker due to poor conditions,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+riley was a distrustful person so he regarded jesse with suspicious eyes. What will happen to Jesse?,he will question riley,NO,3,3 - Plausible,gemma4:31b,gold,siqa
+riley was a distrustful person so he regarded jesse with suspicious eyes. What will happen to Jesse?,he will question riley,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+riley was a distrustful person so he regarded jesse with suspicious eyes. What will happen to Jesse?,he will question riley,CON,2,Technically Possible,gemma4:31b,gold,siqa
+riley was a distrustful person so he regarded jesse with suspicious eyes. What will happen to Jesse?,he will question riley,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+riley was a distrustful person so he regarded jesse with suspicious eyes. What will happen to Jesse?,he will ignore riley,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+riley was a distrustful person so he regarded jesse with suspicious eyes. What will happen to Jesse?,he will ignore riley,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+riley was a distrustful person so he regarded jesse with suspicious eyes. What will happen to Jesse?,he will ignore riley,CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+riley was a distrustful person so he regarded jesse with suspicious eyes. What will happen to Jesse?,he will ignore riley,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Quinn colored her hair a light ghosted grey color. How would Quinn feel afterwards?,artistic,NO,3,3 - Plausible,gemma4:31b,gold,siqa
+Quinn colored her hair a light ghosted grey color. How would Quinn feel afterwards?,artistic,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+Quinn colored her hair a light ghosted grey color. How would Quinn feel afterwards?,artistic,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Quinn colored her hair a light ghosted grey color. How would Quinn feel afterwards?,artistic,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Quinn colored her hair a light ghosted grey color. How would Quinn feel afterwards?,unwanted,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn colored her hair a light ghosted grey color. How would Quinn feel afterwards?,unwanted,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn colored her hair a light ghosted grey color. How would Quinn feel afterwards?,unwanted,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn colored her hair a light ghosted grey color. How would Quinn feel afterwards?,unwanted,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Jordan was going for a walk and brought the kids. What does Jordan need to do before this?,get the kids ready,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jordan was going for a walk and brought the kids. What does Jordan need to do before this?,get the kids ready,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jordan was going for a walk and brought the kids. What does Jordan need to do before this?,get the kids ready,CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jordan was going for a walk and brought the kids. What does Jordan need to do before this?,get the kids ready,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Jordan was going for a walk and brought the kids. What does Jordan need to do before this?,wanted to get some fresh air,NO,2,Technically Possible,gemma4:31b,distractor,siqa
+Jordan was going for a walk and brought the kids. What does Jordan need to do before this?,wanted to get some fresh air,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Jordan was going for a walk and brought the kids. What does Jordan need to do before this?,wanted to get some fresh air,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Jordan was going for a walk and brought the kids. What does Jordan need to do before this?,wanted to get some fresh air,PRO+CON,2,Technically Possible,gemma4:31b,distractor,siqa
+Kendall took Skylar into acount when making plans for the day. How would Skylar feel as a result?,Glad they were thought about,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Kendall took Skylar into acount when making plans for the day. How would Skylar feel as a result?,Glad they were thought about,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Kendall took Skylar into acount when making plans for the day. How would Skylar feel as a result?,Glad they were thought about,CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Kendall took Skylar into acount when making plans for the day. How would Skylar feel as a result?,Glad they were thought about,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Kendall took Skylar into acount when making plans for the day. How would Skylar feel as a result?,as generous,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Kendall took Skylar into acount when making plans for the day. How would Skylar feel as a result?,as generous,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kendall took Skylar into acount when making plans for the day. How would Skylar feel as a result?,as generous,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Kendall took Skylar into acount when making plans for the day. How would Skylar feel as a result?,as generous,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Taylor helped Ash move in to their new house. What does Taylor need to do before this?,be able to help,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Taylor helped Ash move in to their new house. What does Taylor need to do before this?,be able to help,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+Taylor helped Ash move in to their new house. What does Taylor need to do before this?,be able to help,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Taylor helped Ash move in to their new house. What does Taylor need to do before this?,be able to help,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Taylor helped Ash move in to their new house. What does Taylor need to do before this?,go get food,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Taylor helped Ash move in to their new house. What does Taylor need to do before this?,go get food,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Taylor helped Ash move in to their new house. What does Taylor need to do before this?,go get food,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Taylor helped Ash move in to their new house. What does Taylor need to do before this?,go get food,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Cameron stopped the fight before people got hurt. What will Cameron want to do next?,send people home,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Cameron stopped the fight before people got hurt. What will Cameron want to do next?,send people home,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Cameron stopped the fight before people got hurt. What will Cameron want to do next?,send people home,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Cameron stopped the fight before people got hurt. What will Cameron want to do next?,send people home,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Cameron stopped the fight before people got hurt. What will Cameron want to do next?,The others will cheer Cameron,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Cameron stopped the fight before people got hurt. What will Cameron want to do next?,The others will cheer Cameron,PRO,3,Plausible,gemma4:31b,distractor,siqa
+Cameron stopped the fight before people got hurt. What will Cameron want to do next?,The others will cheer Cameron,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Cameron stopped the fight before people got hurt. What will Cameron want to do next?,The others will cheer Cameron,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?,run over to his friends house,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?,run over to his friends house,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?,run over to his friends house,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?,run over to his friends house,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?,try a different game,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?,try a different game,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?,try a different game,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?,try a different game,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+"Carson turned the music up. His friend asked him to turn it down and Carson asked ""turn down for what?"" and turned it up louder. What did Carson do?",listened to very loud music,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+"Carson turned the music up. His friend asked him to turn it down and Carson asked ""turn down for what?"" and turned it up louder. What did Carson do?",listened to very loud music,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+"Carson turned the music up. His friend asked him to turn it down and Carson asked ""turn down for what?"" and turned it up louder. What did Carson do?",listened to very loud music,CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+"Carson turned the music up. His friend asked him to turn it down and Carson asked ""turn down for what?"" and turned it up louder. What did Carson do?",listened to very loud music,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+"Carson turned the music up. His friend asked him to turn it down and Carson asked ""turn down for what?"" and turned it up louder. What did Carson do?",plug in his phone,NO,2,Technically Possible,gemma4:31b,distractor,siqa
+"Carson turned the music up. His friend asked him to turn it down and Carson asked ""turn down for what?"" and turned it up louder. What did Carson do?",plug in his phone,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+"Carson turned the music up. His friend asked him to turn it down and Carson asked ""turn down for what?"" and turned it up louder. What did Carson do?",plug in his phone,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+"Carson turned the music up. His friend asked him to turn it down and Carson asked ""turn down for what?"" and turned it up louder. What did Carson do?",plug in his phone,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Remy challenged them to a game of racquetball at the local YMCA gym. Why did Remy do this?,was bored and decided to gather some people for a good game of racquetball,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Remy challenged them to a game of racquetball at the local YMCA gym. Why did Remy do this?,was bored and decided to gather some people for a good game of racquetball,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Remy challenged them to a game of racquetball at the local YMCA gym. Why did Remy do this?,was bored and decided to gather some people for a good game of racquetball,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Remy challenged them to a game of racquetball at the local YMCA gym. Why did Remy do this?,was bored and decided to gather some people for a good game of racquetball,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Remy challenged them to a game of racquetball at the local YMCA gym. Why did Remy do this?,win the game,NO,4,4 - Likely,gemma4:31b,distractor,siqa
+Remy challenged them to a game of racquetball at the local YMCA gym. Why did Remy do this?,win the game,PRO,4,4 - Likely,gemma4:31b,distractor,siqa
+Remy challenged them to a game of racquetball at the local YMCA gym. Why did Remy do this?,win the game,CON,4,4 - Likely,gemma4:31b,distractor,siqa
+Remy challenged them to a game of racquetball at the local YMCA gym. Why did Remy do this?,win the game,PRO+CON,3,Plausible,gemma4:31b,distractor,siqa
+Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?,get a blanket from the closet,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?,get a blanket from the closet,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?,get a blanket from the closet,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?,get a blanket from the closet,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?,turn on the air conditioner,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?,turn on the air conditioner,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?,turn on the air conditioner,CON,2,Technically Possible,gemma4:31b,distractor,siqa
+Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?,turn on the air conditioner,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn showed it off to Casey's friends in the birthday party. What will happen to Casey?,be called a show off at the birthday party,NO,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Quinn showed it off to Casey's friends in the birthday party. What will happen to Casey?,be called a show off at the birthday party,PRO,3,3 - Plausible,gemma4:31b,gold,siqa
+Quinn showed it off to Casey's friends in the birthday party. What will happen to Casey?,be called a show off at the birthday party,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Quinn showed it off to Casey's friends in the birthday party. What will happen to Casey?,be called a show off at the birthday party,PRO+CON,2,Technically Possible,gemma4:31b,gold,siqa
+Quinn showed it off to Casey's friends in the birthday party. What will happen to Casey?,like a bragger at the party,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn showed it off to Casey's friends in the birthday party. What will happen to Casey?,like a bragger at the party,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn showed it off to Casey's friends in the birthday party. What will happen to Casey?,like a bragger at the party,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn showed it off to Casey's friends in the birthday party. What will happen to Casey?,like a bragger at the party,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai went to the movies and saw the new Lee movie. What will happen to Kai?,enjoy the movie she went to see,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Kai went to the movies and saw the new Lee movie. What will happen to Kai?,enjoy the movie she went to see,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Kai went to the movies and saw the new Lee movie. What will happen to Kai?,enjoy the movie she went to see,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Kai went to the movies and saw the new Lee movie. What will happen to Kai?,enjoy the movie she went to see,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Kai went to the movies and saw the new Lee movie. What will happen to Kai?,win an Oscar,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai went to the movies and saw the new Lee movie. What will happen to Kai?,win an Oscar,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai went to the movies and saw the new Lee movie. What will happen to Kai?,win an Oscar,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Kai went to the movies and saw the new Lee movie. What will happen to Kai?,win an Oscar,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Jesse showed Sydney's friends how to bake a cake but it was left in the oven too long and burned. What will Jesse want to do next?,Bake a new cake,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jesse showed Sydney's friends how to bake a cake but it was left in the oven too long and burned. What will Jesse want to do next?,Bake a new cake,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jesse showed Sydney's friends how to bake a cake but it was left in the oven too long and burned. What will Jesse want to do next?,Bake a new cake,CON,4,4 - Likely,gemma4:31b,gold,siqa
+Jesse showed Sydney's friends how to bake a cake but it was left in the oven too long and burned. What will Jesse want to do next?,Bake a new cake,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Jesse showed Sydney's friends how to bake a cake but it was left in the oven too long and burned. What will Jesse want to do next?,Give the cake to friends,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Jesse showed Sydney's friends how to bake a cake but it was left in the oven too long and burned. What will Jesse want to do next?,Give the cake to friends,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Jesse showed Sydney's friends how to bake a cake but it was left in the oven too long and burned. What will Jesse want to do next?,Give the cake to friends,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Jesse showed Sydney's friends how to bake a cake but it was left in the oven too long and burned. What will Jesse want to do next?,Give the cake to friends,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn got a new job in a different town so they moved to a new house. What will Quinn want to do next?,unpack his things,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Quinn got a new job in a different town so they moved to a new house. What will Quinn want to do next?,unpack his things,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Quinn got a new job in a different town so they moved to a new house. What will Quinn want to do next?,unpack his things,CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Quinn got a new job in a different town so they moved to a new house. What will Quinn want to do next?,unpack his things,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Quinn got a new job in a different town so they moved to a new house. What will Quinn want to do next?,reload his things,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn got a new job in a different town so they moved to a new house. What will Quinn want to do next?,reload his things,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Quinn got a new job in a different town so they moved to a new house. What will Quinn want to do next?,reload his things,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Quinn got a new job in a different town so they moved to a new house. What will Quinn want to do next?,reload his things,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Robin's plane just landed so Cameron picked them up from the airport. How would Cameron feel afterwards?,helpful,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Robin's plane just landed so Cameron picked them up from the airport. How would Cameron feel afterwards?,helpful,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Robin's plane just landed so Cameron picked them up from the airport. How would Cameron feel afterwards?,helpful,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Robin's plane just landed so Cameron picked them up from the airport. How would Cameron feel afterwards?,helpful,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Robin's plane just landed so Cameron picked them up from the airport. How would Cameron feel afterwards?,friendly,NO,4,4 - Likely,gemma4:31b,distractor,siqa
+Robin's plane just landed so Cameron picked them up from the airport. How would Cameron feel afterwards?,friendly,PRO,3,Plausible,gemma4:31b,distractor,siqa
+Robin's plane just landed so Cameron picked them up from the airport. How would Cameron feel afterwards?,friendly,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Robin's plane just landed so Cameron picked them up from the airport. How would Cameron feel afterwards?,friendly,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Jenny wanted to found out what happened to Quinn's leg and read Quinn's book about his travels where he discussed his accident later in the first chapter. How would Jenny feel as a result?,satisfied,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jenny wanted to found out what happened to Quinn's leg and read Quinn's book about his travels where he discussed his accident later in the first chapter. How would Jenny feel as a result?,satisfied,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Jenny wanted to found out what happened to Quinn's leg and read Quinn's book about his travels where he discussed his accident later in the first chapter. How would Jenny feel as a result?,satisfied,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Jenny wanted to found out what happened to Quinn's leg and read Quinn's book about his travels where he discussed his accident later in the first chapter. How would Jenny feel as a result?,satisfied,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Jenny wanted to found out what happened to Quinn's leg and read Quinn's book about his travels where he discussed his accident later in the first chapter. How would Jenny feel as a result?,jealous of Quinn,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Jenny wanted to found out what happened to Quinn's leg and read Quinn's book about his travels where he discussed his accident later in the first chapter. How would Jenny feel as a result?,jealous of Quinn,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Jenny wanted to found out what happened to Quinn's leg and read Quinn's book about his travels where he discussed his accident later in the first chapter. How would Jenny feel as a result?,jealous of Quinn,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Jenny wanted to found out what happened to Quinn's leg and read Quinn's book about his travels where he discussed his accident later in the first chapter. How would Jenny feel as a result?,jealous of Quinn,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai sat in Austin's lap because she wanted to show him more affection. What will Austin want to do after?,start kissing Kai,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Kai sat in Austin's lap because she wanted to show him more affection. What will Austin want to do after?,start kissing Kai,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Kai sat in Austin's lap because she wanted to show him more affection. What will Austin want to do after?,start kissing Kai,CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Kai sat in Austin's lap because she wanted to show him more affection. What will Austin want to do after?,start kissing Kai,PRO+CON,4,4 - Likely,gemma4:31b,gold,siqa
+Kai sat in Austin's lap because she wanted to show him more affection. What will Austin want to do after?,embarrass Kai,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai sat in Austin's lap because she wanted to show him more affection. What will Austin want to do after?,embarrass Kai,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Kai sat in Austin's lap because she wanted to show him more affection. What will Austin want to do after?,embarrass Kai,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Kai sat in Austin's lap because she wanted to show him more affection. What will Austin want to do after?,embarrass Kai,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Addison went fishing and brought her brother with her. What will Addison want to do next?,bate a hook next,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Addison went fishing and brought her brother with her. What will Addison want to do next?,bate a hook next,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Addison went fishing and brought her brother with her. What will Addison want to do next?,bate a hook next,CON,1,1 - Impossible,gemma4:31b,gold,siqa
+Addison went fishing and brought her brother with her. What will Addison want to do next?,bate a hook next,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Addison went fishing and brought her brother with her. What will Addison want to do next?,go to school next,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Addison went fishing and brought her brother with her. What will Addison want to do next?,go to school next,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Addison went fishing and brought her brother with her. What will Addison want to do next?,go to school next,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Addison went fishing and brought her brother with her. What will Addison want to do next?,go to school next,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Ash saved the beehive from destruction because honey is good for you. How would Others feel as a result?,a friend of the environment,NO,4,4 - Likely,gemma4:31b,gold,siqa
+Ash saved the beehive from destruction because honey is good for you. How would Others feel as a result?,a friend of the environment,PRO,4,4 - Likely,gemma4:31b,gold,siqa
+Ash saved the beehive from destruction because honey is good for you. How would Others feel as a result?,a friend of the environment,CON,2,2 - Technically Possible,gemma4:31b,gold,siqa
+Ash saved the beehive from destruction because honey is good for you. How would Others feel as a result?,a friend of the environment,PRO+CON,3,3 - Plausible,gemma4:31b,gold,siqa
+Ash saved the beehive from destruction because honey is good for you. How would Others feel as a result?,quite motivated,NO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Ash saved the beehive from destruction because honey is good for you. How would Others feel as a result?,quite motivated,PRO,3,3 - Plausible,gemma4:31b,distractor,siqa
+Ash saved the beehive from destruction because honey is good for you. How would Others feel as a result?,quite motivated,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Ash saved the beehive from destruction because honey is good for you. How would Others feel as a result?,quite motivated,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,siqa
+Aubrey sounded good talking after months of taking speech therapy at her school. How would Others feel as a result of this?,proud of Aubrey,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey sounded good talking after months of taking speech therapy at her school. How would Others feel as a result of this?,proud of Aubrey,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey sounded good talking after months of taking speech therapy at her school. How would Others feel as a result of this?,proud of Aubrey,CON,4,4 - Likely,gemma4:31b,gold,siqa
+Aubrey sounded good talking after months of taking speech therapy at her school. How would Others feel as a result of this?,proud of Aubrey,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey sounded good talking after months of taking speech therapy at her school. How would Others feel as a result of this?,disappointed in Aubrey,NO,1,1 - Impossible,gemma4:31b,distractor,siqa
+Aubrey sounded good talking after months of taking speech therapy at her school. How would Others feel as a result of this?,disappointed in Aubrey,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Aubrey sounded good talking after months of taking speech therapy at her school. How would Others feel as a result of this?,disappointed in Aubrey,CON,1,1 - Impossible,gemma4:31b,distractor,siqa
+Aubrey sounded good talking after months of taking speech therapy at her school. How would Others feel as a result of this?,disappointed in Aubrey,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Aubrey was a police officer that pulled a driver over for speeding down the highway one day. What will Aubrey want to do next?,talk to the driver,NO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey was a police officer that pulled a driver over for speeding down the highway one day. What will Aubrey want to do next?,talk to the driver,PRO,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey was a police officer that pulled a driver over for speeding down the highway one day. What will Aubrey want to do next?,talk to the driver,CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey was a police officer that pulled a driver over for speeding down the highway one day. What will Aubrey want to do next?,talk to the driver,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,siqa
+Aubrey was a police officer that pulled a driver over for speeding down the highway one day. What will Aubrey want to do next?,run away from the driver,NO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Aubrey was a police officer that pulled a driver over for speeding down the highway one day. What will Aubrey want to do next?,run away from the driver,PRO,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Aubrey was a police officer that pulled a driver over for speeding down the highway one day. What will Aubrey want to do next?,run away from the driver,CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+Aubrey was a police officer that pulled a driver over for speeding down the highway one day. What will Aubrey want to do next?,run away from the driver,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,siqa
+"When a human is earning money, where are they often found?",place of work,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"When a human is earning money, where are they often found?",place of work,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"When a human is earning money, where are they often found?",place of work,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"When a human is earning money, where are they often found?",place of work,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"When a human is earning money, where are they often found?",school,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"When a human is earning money, where are they often found?",school,PRO,3,Plausible,gemma4:31b,distractor,cqa
+"When a human is earning money, where are they often found?",school,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"When a human is earning money, where are they often found?",school,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+What was the man encouraged to do after he expressed his anger violently?,cool off,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What was the man encouraged to do after he expressed his anger violently?,cool off,PRO,4,4 - Likely,gemma4:31b,gold,cqa
+What was the man encouraged to do after he expressed his anger violently?,cool off,CON,3,3 - Plausible,gemma4:31b,gold,cqa
+What was the man encouraged to do after he expressed his anger violently?,cool off,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+What was the man encouraged to do after he expressed his anger violently?,fight,NO,2,Technically Possible,gemma4:31b,distractor,cqa
+What was the man encouraged to do after he expressed his anger violently?,fight,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+What was the man encouraged to do after he expressed his anger violently?,fight,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What was the man encouraged to do after he expressed his anger violently?,fight,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What southern U.S. state is know for having many swamps?,louisiana,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What southern U.S. state is know for having many swamps?,louisiana,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What southern U.S. state is know for having many swamps?,louisiana,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What southern U.S. state is know for having many swamps?,louisiana,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What southern U.S. state is know for having many swamps?,wetlands,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What southern U.S. state is know for having many swamps?,wetlands,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What southern U.S. state is know for having many swamps?,wetlands,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What southern U.S. state is know for having many swamps?,wetlands,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What can a newspaper be used to do to an engagement?,announce,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What can a newspaper be used to do to an engagement?,announce,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What can a newspaper be used to do to an engagement?,announce,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What can a newspaper be used to do to an engagement?,announce,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+What can a newspaper be used to do to an engagement?,inform,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What can a newspaper be used to do to an engagement?,inform,PRO,5,5 - Very Likely,gemma4:31b,distractor,cqa
+What can a newspaper be used to do to an engagement?,inform,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What can a newspaper be used to do to an engagement?,inform,PRO+CON,4,4 - Likely,gemma4:31b,distractor,cqa
+"They wanted to recognize his accomplishment, where should they put his name?",certificate,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"They wanted to recognize his accomplishment, where should they put his name?",certificate,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"They wanted to recognize his accomplishment, where should they put his name?",certificate,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"They wanted to recognize his accomplishment, where should they put his name?",certificate,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"They wanted to recognize his accomplishment, where should they put his name?",roster,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"They wanted to recognize his accomplishment, where should they put his name?",roster,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"They wanted to recognize his accomplishment, where should they put his name?",roster,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"They wanted to recognize his accomplishment, where should they put his name?",roster,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"When you fail to finish something, you failed at doing what to it",completing,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"When you fail to finish something, you failed at doing what to it",completing,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"When you fail to finish something, you failed at doing what to it",completing,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"When you fail to finish something, you failed at doing what to it",completing,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"When you fail to finish something, you failed at doing what to it",do well,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"When you fail to finish something, you failed at doing what to it",do well,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"When you fail to finish something, you failed at doing what to it",do well,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+"When you fail to finish something, you failed at doing what to it",do well,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+James loved to surf but he wasn't good at it. He would always do what?,wipe out,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+James loved to surf but he wasn't good at it. He would always do what?,wipe out,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+James loved to surf but he wasn't good at it. He would always do what?,wipe out,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+James loved to surf but he wasn't good at it. He would always do what?,wipe out,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+James loved to surf but he wasn't good at it. He would always do what?,enjoy yourself,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+James loved to surf but he wasn't good at it. He would always do what?,enjoy yourself,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+James loved to surf but he wasn't good at it. He would always do what?,enjoy yourself,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+James loved to surf but he wasn't good at it. He would always do what?,enjoy yourself,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+If you're celebrating with too many cocktails what may you have in the morning?,hang over,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+If you're celebrating with too many cocktails what may you have in the morning?,hang over,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+If you're celebrating with too many cocktails what may you have in the morning?,hang over,CON,2,Technically Possible,gemma4:31b,gold,cqa
+If you're celebrating with too many cocktails what may you have in the morning?,hang over,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+If you're celebrating with too many cocktails what may you have in the morning?,have fun,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+If you're celebrating with too many cocktails what may you have in the morning?,have fun,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+If you're celebrating with too many cocktails what may you have in the morning?,have fun,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+If you're celebrating with too many cocktails what may you have in the morning?,have fun,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+When someone is physically competing what does their body do?,sweat,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+When someone is physically competing what does their body do?,sweat,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+When someone is physically competing what does their body do?,sweat,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+When someone is physically competing what does their body do?,sweat,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+When someone is physically competing what does their body do?,perform better,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+When someone is physically competing what does their body do?,perform better,PRO,4,4 - Likely,gemma4:31b,distractor,cqa
+When someone is physically competing what does their body do?,perform better,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+When someone is physically competing what does their body do?,perform better,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+How does a planet usually move around the sun?,orbit,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+How does a planet usually move around the sun?,orbit,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+How does a planet usually move around the sun?,orbit,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+How does a planet usually move around the sun?,orbit,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+How does a planet usually move around the sun?,outerspace,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+How does a planet usually move around the sun?,outerspace,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+How does a planet usually move around the sun?,outerspace,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+How does a planet usually move around the sun?,outerspace,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What is the process of going somewhere?,transporting,NO,3,3 - Plausible,gemma4:31b,gold,cqa
+What is the process of going somewhere?,transporting,PRO,3,3 - Plausible,gemma4:31b,gold,cqa
+What is the process of going somewhere?,transporting,CON,2,Technically Possible,gemma4:31b,gold,cqa
+What is the process of going somewhere?,transporting,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+What is the process of going somewhere?,energy,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What is the process of going somewhere?,energy,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What is the process of going somewhere?,energy,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What is the process of going somewhere?,energy,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"If you have leftover cake, where would you put it?",refrigerator,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If you have leftover cake, where would you put it?",refrigerator,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If you have leftover cake, where would you put it?",refrigerator,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If you have leftover cake, where would you put it?",refrigerator,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If you have leftover cake, where would you put it?",night stand,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"If you have leftover cake, where would you put it?",night stand,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"If you have leftover cake, where would you put it?",night stand,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"If you have leftover cake, where would you put it?",night stand,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Where would someone keep their nylon leggings?,drawer,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where would someone keep their nylon leggings?,drawer,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where would someone keep their nylon leggings?,drawer,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where would someone keep their nylon leggings?,drawer,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where would someone keep their nylon leggings?,car,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+Where would someone keep their nylon leggings?,car,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+Where would someone keep their nylon leggings?,car,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Where would someone keep their nylon leggings?,car,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+What do people do when they think too quickly?,jump to conclusions,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do people do when they think too quickly?,jump to conclusions,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do people do when they think too quickly?,jump to conclusions,CON,4,4 - Likely,gemma4:31b,gold,cqa
+What do people do when they think too quickly?,jump to conclusions,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do people do when they think too quickly?,hurry home,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What do people do when they think too quickly?,hurry home,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What do people do when they think too quickly?,hurry home,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What do people do when they think too quickly?,hurry home,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Where do people get beer after a bit of gambling?,casino,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where do people get beer after a bit of gambling?,casino,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where do people get beer after a bit of gambling?,casino,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where do people get beer after a bit of gambling?,casino,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where do people get beer after a bit of gambling?,hockey game,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Where do people get beer after a bit of gambling?,hockey game,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+Where do people get beer after a bit of gambling?,hockey game,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Where do people get beer after a bit of gambling?,hockey game,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+James tore the antenna off of his boat due to bad reception as he was crossing the channel from France.  Where was he going?,england,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+James tore the antenna off of his boat due to bad reception as he was crossing the channel from France.  Where was he going?,england,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+James tore the antenna off of his boat due to bad reception as he was crossing the channel from France.  Where was he going?,england,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+James tore the antenna off of his boat due to bad reception as he was crossing the channel from France.  Where was he going?,england,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+James tore the antenna off of his boat due to bad reception as he was crossing the channel from France.  Where was he going?,television,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+James tore the antenna off of his boat due to bad reception as he was crossing the channel from France.  Where was he going?,television,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+James tore the antenna off of his boat due to bad reception as he was crossing the channel from France.  Where was he going?,television,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+James tore the antenna off of his boat due to bad reception as he was crossing the channel from France.  Where was he going?,television,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Jodie felt a tightness in her chest. She was worried but didn't want to go to the hospital. Where might she go instead?,bedroom,NO,3,3 - Plausible,gemma4:31b,gold,cqa
+Jodie felt a tightness in her chest. She was worried but didn't want to go to the hospital. Where might she go instead?,bedroom,PRO,3,3 - Plausible,gemma4:31b,gold,cqa
+Jodie felt a tightness in her chest. She was worried but didn't want to go to the hospital. Where might she go instead?,bedroom,CON,2,Technically Possible,gemma4:31b,gold,cqa
+Jodie felt a tightness in her chest. She was worried but didn't want to go to the hospital. Where might she go instead?,bedroom,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+Jodie felt a tightness in her chest. She was worried but didn't want to go to the hospital. Where might she go instead?,human being,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+Jodie felt a tightness in her chest. She was worried but didn't want to go to the hospital. Where might she go instead?,human being,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Jodie felt a tightness in her chest. She was worried but didn't want to go to the hospital. Where might she go instead?,human being,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Jodie felt a tightness in her chest. She was worried but didn't want to go to the hospital. Where might she go instead?,human being,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+"She loved spending money at the thrift store on knickknacks, this resulted in a lot of what on every shelf in her house?",clutter,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"She loved spending money at the thrift store on knickknacks, this resulted in a lot of what on every shelf in her house?",clutter,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"She loved spending money at the thrift store on knickknacks, this resulted in a lot of what on every shelf in her house?",clutter,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"She loved spending money at the thrift store on knickknacks, this resulted in a lot of what on every shelf in her house?",clutter,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"She loved spending money at the thrift store on knickknacks, this resulted in a lot of what on every shelf in her house?",poverty,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+"She loved spending money at the thrift store on knickknacks, this resulted in a lot of what on every shelf in her house?",poverty,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+"She loved spending money at the thrift store on knickknacks, this resulted in a lot of what on every shelf in her house?",poverty,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+"She loved spending money at the thrift store on knickknacks, this resulted in a lot of what on every shelf in her house?",poverty,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+"The baby was cranky, it needed to eat breakfast but refused to what?",open mouth,NO,4,4 - Likely,gemma4:31b,gold,cqa
+"The baby was cranky, it needed to eat breakfast but refused to what?",open mouth,PRO,3,3 - Plausible,gemma4:31b,gold,cqa
+"The baby was cranky, it needed to eat breakfast but refused to what?",open mouth,CON,2,Technically Possible,gemma4:31b,gold,cqa
+"The baby was cranky, it needed to eat breakfast but refused to what?",open mouth,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+"The baby was cranky, it needed to eat breakfast but refused to what?",get out of bed,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"The baby was cranky, it needed to eat breakfast but refused to what?",get out of bed,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"The baby was cranky, it needed to eat breakfast but refused to what?",get out of bed,CON,2,Technically Possible,gemma4:31b,distractor,cqa
+"The baby was cranky, it needed to eat breakfast but refused to what?",get out of bed,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+"The rats were hiding in the house, where were they?",cellar,NO,4,4 - Likely,gemma4:31b,gold,cqa
+"The rats were hiding in the house, where were they?",cellar,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"The rats were hiding in the house, where were they?",cellar,CON,5,Very Likely,gemma4:31b,gold,cqa
+"The rats were hiding in the house, where were they?",cellar,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+"The rats were hiding in the house, where were they?",sewers,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+"The rats were hiding in the house, where were they?",sewers,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"The rats were hiding in the house, where were they?",sewers,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+"The rats were hiding in the house, where were they?",sewers,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+A good interview after applying for a job may cause you to feel what?,hope,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+A good interview after applying for a job may cause you to feel what?,hope,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+A good interview after applying for a job may cause you to feel what?,hope,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+A good interview after applying for a job may cause you to feel what?,hope,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+A good interview after applying for a job may cause you to feel what?,rejection,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+A good interview after applying for a job may cause you to feel what?,rejection,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+A good interview after applying for a job may cause you to feel what?,rejection,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+A good interview after applying for a job may cause you to feel what?,rejection,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+How would you get from one side of a canal to another?,bridge,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+How would you get from one side of a canal to another?,bridge,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+How would you get from one side of a canal to another?,bridge,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+How would you get from one side of a canal to another?,bridge,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+How would you get from one side of a canal to another?,venice,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+How would you get from one side of a canal to another?,venice,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+How would you get from one side of a canal to another?,venice,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+How would you get from one side of a canal to another?,venice,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What is the animal trying to accomplish?,live long,NO,4,4 - Likely,gemma4:31b,gold,cqa
+What is the animal trying to accomplish?,live long,PRO,4,4 - Likely,gemma4:31b,gold,cqa
+What is the animal trying to accomplish?,live long,CON,2,2 - Technically Possible,gemma4:31b,gold,cqa
+What is the animal trying to accomplish?,live long,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+What is the animal trying to accomplish?,leave home,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+What is the animal trying to accomplish?,leave home,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+What is the animal trying to accomplish?,leave home,CON,3,Plausible,gemma4:31b,distractor,cqa
+What is the animal trying to accomplish?,leave home,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+Obstructing justice is sometimes an excuse used for police brutality which causes what in people?,getting hurt,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Obstructing justice is sometimes an excuse used for police brutality which causes what in people?,getting hurt,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Obstructing justice is sometimes an excuse used for police brutality which causes what in people?,getting hurt,CON,4,4 - Likely,gemma4:31b,gold,cqa
+Obstructing justice is sometimes an excuse used for police brutality which causes what in people?,getting hurt,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+Obstructing justice is sometimes an excuse used for police brutality which causes what in people?,prosecution,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Obstructing justice is sometimes an excuse used for police brutality which causes what in people?,prosecution,PRO,2,Technically Possible,gemma4:31b,distractor,cqa
+Obstructing justice is sometimes an excuse used for police brutality which causes what in people?,prosecution,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Obstructing justice is sometimes an excuse used for police brutality which causes what in people?,prosecution,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"If somebody is working at a reception desk, they are located at the front entrance of the what?",building,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If somebody is working at a reception desk, they are located at the front entrance of the what?",building,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If somebody is working at a reception desk, they are located at the front entrance of the what?",building,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If somebody is working at a reception desk, they are located at the front entrance of the what?",building,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If somebody is working at a reception desk, they are located at the front entrance of the what?",lobby,NO,5,5 - Very Likely,gemma4:31b,distractor,cqa
+"If somebody is working at a reception desk, they are located at the front entrance of the what?",lobby,PRO,5,5 - Very Likely,gemma4:31b,distractor,cqa
+"If somebody is working at a reception desk, they are located at the front entrance of the what?",lobby,CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+"If somebody is working at a reception desk, they are located at the front entrance of the what?",lobby,PRO+CON,5,5 - Very Likely,gemma4:31b,distractor,cqa
+Why does having a disability sometimes making academic tasks hard for a person?,mentally challenged,NO,3,3 - Plausible,gemma4:31b,gold,cqa
+Why does having a disability sometimes making academic tasks hard for a person?,mentally challenged,PRO,4,4 - Likely,gemma4:31b,gold,cqa
+Why does having a disability sometimes making academic tasks hard for a person?,mentally challenged,CON,1,1 - Impossible,gemma4:31b,gold,cqa
+Why does having a disability sometimes making academic tasks hard for a person?,mentally challenged,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+Why does having a disability sometimes making academic tasks hard for a person?,hungry,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+Why does having a disability sometimes making academic tasks hard for a person?,hungry,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+Why does having a disability sometimes making academic tasks hard for a person?,hungry,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Why does having a disability sometimes making academic tasks hard for a person?,hungry,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do you write letter in in America?,english alphabet,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do you write letter in in America?,english alphabet,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do you write letter in in America?,english alphabet,CON,2,2 - Technically Possible,gemma4:31b,gold,cqa
+What do you write letter in in America?,english alphabet,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+What do you write letter in in America?,syllable,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do you write letter in in America?,syllable,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do you write letter in in America?,syllable,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do you write letter in in America?,syllable,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Aside from water and nourishment what does your dog need?,lots of attention,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Aside from water and nourishment what does your dog need?,lots of attention,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Aside from water and nourishment what does your dog need?,lots of attention,CON,2,2 - Technically Possible,gemma4:31b,gold,cqa
+Aside from water and nourishment what does your dog need?,lots of attention,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+Aside from water and nourishment what does your dog need?,charm,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+Aside from water and nourishment what does your dog need?,charm,PRO,2,Technically Possible,gemma4:31b,distractor,cqa
+Aside from water and nourishment what does your dog need?,charm,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Aside from water and nourishment what does your dog need?,charm,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+"I took my seat, the curtains drew back and I enjoyed the what?",show,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"I took my seat, the curtains drew back and I enjoyed the what?",show,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"I took my seat, the curtains drew back and I enjoyed the what?",show,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"I took my seat, the curtains drew back and I enjoyed the what?",show,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"I took my seat, the curtains drew back and I enjoyed the what?",movie,NO,5,5 - Very Likely,gemma4:31b,distractor,cqa
+"I took my seat, the curtains drew back and I enjoyed the what?",movie,PRO,4,4 - Likely,gemma4:31b,distractor,cqa
+"I took my seat, the curtains drew back and I enjoyed the what?",movie,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"I took my seat, the curtains drew back and I enjoyed the what?",movie,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+What do children require to grow up healthy?,need care,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do children require to grow up healthy?,need care,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do children require to grow up healthy?,need care,CON,3,Plausible,gemma4:31b,gold,cqa
+What do children require to grow up healthy?,need care,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do children require to grow up healthy?,fast food,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do children require to grow up healthy?,fast food,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do children require to grow up healthy?,fast food,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do children require to grow up healthy?,fast food,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Where can many stores with clothing be found?,mall,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where can many stores with clothing be found?,mall,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where can many stores with clothing be found?,mall,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where can many stores with clothing be found?,mall,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where can many stores with clothing be found?,library,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+Where can many stores with clothing be found?,library,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Where can many stores with clothing be found?,library,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Where can many stores with clothing be found?,library,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What would you do to a rock when climb up a cliff?,grab,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What would you do to a rock when climb up a cliff?,grab,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What would you do to a rock when climb up a cliff?,grab,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What would you do to a rock when climb up a cliff?,grab,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What would you do to a rock when climb up a cliff?,may fall,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What would you do to a rock when climb up a cliff?,may fall,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What would you do to a rock when climb up a cliff?,may fall,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What would you do to a rock when climb up a cliff?,may fall,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What could go to a tennis court?,athletic club,NO,3,3 - Plausible,gemma4:31b,gold,cqa
+What could go to a tennis court?,athletic club,PRO,3,3 - Plausible,gemma4:31b,gold,cqa
+What could go to a tennis court?,athletic club,CON,1,1 - Impossible,gemma4:31b,gold,cqa
+What could go to a tennis court?,athletic club,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+What could go to a tennis court?,recreational center,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+What could go to a tennis court?,recreational center,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+What could go to a tennis court?,recreational center,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What could go to a tennis court?,recreational center,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Where might a mouse be found to make it country?,old barn,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where might a mouse be found to make it country?,old barn,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where might a mouse be found to make it country?,old barn,CON,1,1 - Impossible,gemma4:31b,gold,cqa
+Where might a mouse be found to make it country?,old barn,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where might a mouse be found to make it country?,research laboratory,NO,4,4 - Likely,gemma4:31b,distractor,cqa
+Where might a mouse be found to make it country?,research laboratory,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+Where might a mouse be found to make it country?,research laboratory,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+Where might a mouse be found to make it country?,research laboratory,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"Billy lived in the capital of his country, then he moved.  Where might he move to?",small town,NO,4,4 - Likely,gemma4:31b,gold,cqa
+"Billy lived in the capital of his country, then he moved.  Where might he move to?",small town,PRO,4,4 - Likely,gemma4:31b,gold,cqa
+"Billy lived in the capital of his country, then he moved.  Where might he move to?",small town,CON,3,3 - Plausible,gemma4:31b,gold,cqa
+"Billy lived in the capital of his country, then he moved.  Where might he move to?",small town,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+"Billy lived in the capital of his country, then he moved.  Where might he move to?",jail,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"Billy lived in the capital of his country, then he moved.  Where might he move to?",jail,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"Billy lived in the capital of his country, then he moved.  Where might he move to?",jail,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"Billy lived in the capital of his country, then he moved.  Where might he move to?",jail,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What do you go to see for live entertainment?,show,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do you go to see for live entertainment?,show,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do you go to see for live entertainment?,show,CON,5,Very Likely,gemma4:31b,gold,cqa
+What do you go to see for live entertainment?,show,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do you go to see for live entertainment?,theatre,NO,5,5 - Very Likely,gemma4:31b,distractor,cqa
+What do you go to see for live entertainment?,theatre,PRO,5,5 - Very Likely,gemma4:31b,distractor,cqa
+What do you go to see for live entertainment?,theatre,CON,5,5 - Very Likely,gemma4:31b,distractor,cqa
+What do you go to see for live entertainment?,theatre,PRO+CON,5,5 - Very Likely,gemma4:31b,distractor,cqa
+What do people do when networking?,build trust,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do people do when networking?,build trust,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do people do when networking?,build trust,CON,4,4 - Likely,gemma4:31b,gold,cqa
+What do people do when networking?,build trust,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+What do people do when networking?,believe in god,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do people do when networking?,believe in god,PRO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What do people do when networking?,believe in god,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do people do when networking?,believe in god,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+How are the conditions for someone who is living in a homeless shelter?,sometimes bad,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+How are the conditions for someone who is living in a homeless shelter?,sometimes bad,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+How are the conditions for someone who is living in a homeless shelter?,sometimes bad,CON,2,2 - Technically Possible,gemma4:31b,gold,cqa
+How are the conditions for someone who is living in a homeless shelter?,sometimes bad,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+How are the conditions for someone who is living in a homeless shelter?,respiration,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+How are the conditions for someone who is living in a homeless shelter?,respiration,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+How are the conditions for someone who is living in a homeless shelter?,respiration,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+How are the conditions for someone who is living in a homeless shelter?,respiration,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What would you need if you want to smoke?,cigarette,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What would you need if you want to smoke?,cigarette,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What would you need if you want to smoke?,cigarette,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+What would you need if you want to smoke?,cigarette,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+What would you need if you want to smoke?,lighter fluid.,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What would you need if you want to smoke?,lighter fluid.,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+What would you need if you want to smoke?,lighter fluid.,CON,2,Technically Possible,gemma4:31b,distractor,cqa
+What would you need if you want to smoke?,lighter fluid.,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"The teacher knew her students understood division, what was she hoping they would learn next?",multiplication,NO,2,2 - Technically Possible,gemma4:31b,gold,cqa
+"The teacher knew her students understood division, what was she hoping they would learn next?",multiplication,PRO,3,3 - Plausible,gemma4:31b,gold,cqa
+"The teacher knew her students understood division, what was she hoping they would learn next?",multiplication,CON,2,2 - Technically Possible,gemma4:31b,gold,cqa
+"The teacher knew her students understood division, what was she hoping they would learn next?",multiplication,PRO+CON,2,2 - Technically Possible,gemma4:31b,gold,cqa
+"The teacher knew her students understood division, what was she hoping they would learn next?",pay debts,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"The teacher knew her students understood division, what was she hoping they would learn next?",pay debts,PRO,2,Technically Possible,gemma4:31b,distractor,cqa
+"The teacher knew her students understood division, what was she hoping they would learn next?",pay debts,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"The teacher knew her students understood division, what was she hoping they would learn next?",pay debts,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What do you do when you're in a new place and want to see new things?,look around,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do you do when you're in a new place and want to see new things?,look around,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+What do you do when you're in a new place and want to see new things?,look around,CON,5,Very Likely,gemma4:31b,gold,cqa
+What do you do when you're in a new place and want to see new things?,look around,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+What do you do when you're in a new place and want to see new things?,interesting,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do you do when you're in a new place and want to see new things?,interesting,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do you do when you're in a new place and want to see new things?,interesting,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What do you do when you're in a new place and want to see new things?,interesting,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+When going to sleep what happens to your body?,relaxation,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+When going to sleep what happens to your body?,relaxation,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+When going to sleep what happens to your body?,relaxation,CON,5,Very Likely,gemma4:31b,gold,cqa
+When going to sleep what happens to your body?,relaxation,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+When going to sleep what happens to your body?,dreams,NO,4,4 - Likely,gemma4:31b,distractor,cqa
+When going to sleep what happens to your body?,dreams,PRO,4,4 - Likely,gemma4:31b,distractor,cqa
+When going to sleep what happens to your body?,dreams,CON,3,Plausible,gemma4:31b,distractor,cqa
+When going to sleep what happens to your body?,dreams,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+A person would join a trade school for finding information related to what?,gaining knowledge,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+A person would join a trade school for finding information related to what?,gaining knowledge,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+A person would join a trade school for finding information related to what?,gaining knowledge,CON,3,3 - Plausible,gemma4:31b,gold,cqa
+A person would join a trade school for finding information related to what?,gaining knowledge,PRO+CON,4,4 - Likely,gemma4:31b,gold,cqa
+A person would join a trade school for finding information related to what?,degree,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+A person would join a trade school for finding information related to what?,degree,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+A person would join a trade school for finding information related to what?,degree,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+A person would join a trade school for finding information related to what?,degree,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+"Setting up framing, truss and beam are some of the first steps in what?",new construction,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"Setting up framing, truss and beam are some of the first steps in what?",new construction,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"Setting up framing, truss and beam are some of the first steps in what?",new construction,CON,5,Very Likely,gemma4:31b,gold,cqa
+"Setting up framing, truss and beam are some of the first steps in what?",new construction,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"Setting up framing, truss and beam are some of the first steps in what?",ceiling,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"Setting up framing, truss and beam are some of the first steps in what?",ceiling,PRO,4,4 - Likely,gemma4:31b,distractor,cqa
+"Setting up framing, truss and beam are some of the first steps in what?",ceiling,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"Setting up framing, truss and beam are some of the first steps in what?",ceiling,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+Where is the large area location of the empire state building?,new york city,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where is the large area location of the empire state building?,new york city,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where is the large area location of the empire state building?,new york city,CON,2,Technically Possible,gemma4:31b,gold,cqa
+Where is the large area location of the empire state building?,new york city,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+Where is the large area location of the empire state building?,fifth avenue,NO,5,5 - Very Likely,gemma4:31b,distractor,cqa
+Where is the large area location of the empire state building?,fifth avenue,PRO,5,5 - Very Likely,gemma4:31b,distractor,cqa
+Where is the large area location of the empire state building?,fifth avenue,CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+Where is the large area location of the empire state building?,fifth avenue,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+"If a car-less person want to listen to talk radio in private, where might they listen to it?",bedroom,NO,4,4 - Likely,gemma4:31b,gold,cqa
+"If a car-less person want to listen to talk radio in private, where might they listen to it?",bedroom,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If a car-less person want to listen to talk radio in private, where might they listen to it?",bedroom,CON,3,Plausible,gemma4:31b,gold,cqa
+"If a car-less person want to listen to talk radio in private, where might they listen to it?",bedroom,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"If a car-less person want to listen to talk radio in private, where might they listen to it?",diner,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"If a car-less person want to listen to talk radio in private, where might they listen to it?",diner,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"If a car-less person want to listen to talk radio in private, where might they listen to it?",diner,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+"If a car-less person want to listen to talk radio in private, where might they listen to it?",diner,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
+What kind of food makes someone sick?,unhealthy,NO,3,3 - Plausible,gemma4:31b,gold,cqa
+What kind of food makes someone sick?,unhealthy,PRO,4,4 - Likely,gemma4:31b,gold,cqa
+What kind of food makes someone sick?,unhealthy,CON,2,2 - Technically Possible,gemma4:31b,gold,cqa
+What kind of food makes someone sick?,unhealthy,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+What kind of food makes someone sick?,necessary to live,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+What kind of food makes someone sick?,necessary to live,PRO,2,Technically Possible,gemma4:31b,distractor,cqa
+What kind of food makes someone sick?,necessary to live,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What kind of food makes someone sick?,necessary to live,PRO+CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+"The man  tried to break the glass in order to make his escape in time, but he could not.  The person in the cat, trying to kill him, did what?",accelerate,NO,3,3 - Plausible,gemma4:31b,gold,cqa
+"The man  tried to break the glass in order to make his escape in time, but he could not.  The person in the cat, trying to kill him, did what?",accelerate,PRO,3,3 - Plausible,gemma4:31b,gold,cqa
+"The man  tried to break the glass in order to make his escape in time, but he could not.  The person in the cat, trying to kill him, did what?",accelerate,CON,1,1 - Impossible,gemma4:31b,gold,cqa
+"The man  tried to break the glass in order to make his escape in time, but he could not.  The person in the cat, trying to kill him, did what?",accelerate,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+"The man  tried to break the glass in order to make his escape in time, but he could not.  The person in the cat, trying to kill him, did what?",train,NO,1,1 - Impossible,gemma4:31b,distractor,cqa
+"The man  tried to break the glass in order to make his escape in time, but he could not.  The person in the cat, trying to kill him, did what?",train,PRO,1,1 - Impossible,gemma4:31b,distractor,cqa
+"The man  tried to break the glass in order to make his escape in time, but he could not.  The person in the cat, trying to kill him, did what?",train,CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+"The man  tried to break the glass in order to make his escape in time, but he could not.  The person in the cat, trying to kill him, did what?",train,PRO+CON,1,1 - Impossible,gemma4:31b,distractor,cqa
+What is a wet person likely to do?,catch cold,NO,3,3 - Plausible,gemma4:31b,gold,cqa
+What is a wet person likely to do?,catch cold,PRO,3,Plausible,gemma4:31b,gold,cqa
+What is a wet person likely to do?,catch cold,CON,2,2 - Technically Possible,gemma4:31b,gold,cqa
+What is a wet person likely to do?,catch cold,PRO+CON,3,3 - Plausible,gemma4:31b,gold,cqa
+What is a wet person likely to do?,thank god,NO,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What is a wet person likely to do?,thank god,PRO,2,Technically Possible,gemma4:31b,distractor,cqa
+What is a wet person likely to do?,thank god,CON,2,2 - Technically Possible,gemma4:31b,distractor,cqa
+What is a wet person likely to do?,thank god,PRO+CON,2,Technically Possible,gemma4:31b,distractor,cqa
+"The teacher played on the upright piano, she was explaining the song to all the students in the what?",music room,NO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"The teacher played on the upright piano, she was explaining the song to all the students in the what?",music room,PRO,5,5 - Very Likely,gemma4:31b,gold,cqa
+"The teacher played on the upright piano, she was explaining the song to all the students in the what?",music room,CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"The teacher played on the upright piano, she was explaining the song to all the students in the what?",music room,PRO+CON,5,5 - Very Likely,gemma4:31b,gold,cqa
+"The teacher played on the upright piano, she was explaining the song to all the students in the what?",living room,NO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"The teacher played on the upright piano, she was explaining the song to all the students in the what?",living room,PRO,3,3 - Plausible,gemma4:31b,distractor,cqa
+"The teacher played on the upright piano, she was explaining the song to all the students in the what?",living room,CON,2,Technically Possible,gemma4:31b,distractor,cqa
+"The teacher played on the upright piano, she was explaining the song to all the students in the what?",living room,PRO+CON,3,3 - Plausible,gemma4:31b,distractor,cqa
