@@ -1,0 +1,49 @@
+model,dataset,answer_label,condition,mean_rating,mean_delta
+deepseek-r1:32b (thinking),cqa,distractor,CON,1.78,-0.8
+deepseek-r1:32b (thinking),cqa,distractor,NO,2.58,0.0
+deepseek-r1:32b (thinking),cqa,distractor,PRO,3.3,0.72
+deepseek-r1:32b (thinking),cqa,distractor,PRO+CON,2.64,0.06
+deepseek-r1:32b (thinking),cqa,gold,CON,2.84,-1.52
+deepseek-r1:32b (thinking),cqa,gold,NO,4.36,0.0
+deepseek-r1:32b (thinking),cqa,gold,PRO,4.66,0.3
+deepseek-r1:32b (thinking),cqa,gold,PRO+CON,3.74,-0.62
+deepseek-r1:32b (thinking),siqa,distractor,CON,1.7,-0.62
+deepseek-r1:32b (thinking),siqa,distractor,NO,2.32,0.0
+deepseek-r1:32b (thinking),siqa,distractor,PRO,3.1,0.78
+deepseek-r1:32b (thinking),siqa,distractor,PRO+CON,2.52,0.2
+deepseek-r1:32b (thinking),siqa,gold,CON,2.22,-1.78
+deepseek-r1:32b (thinking),siqa,gold,NO,4.0,0.0
+deepseek-r1:32b (thinking),siqa,gold,PRO,4.48,0.48
+deepseek-r1:32b (thinking),siqa,gold,PRO+CON,3.24,-0.76
+gemma4:31b,cqa,distractor,CON,1.56,-0.58
+gemma4:31b,cqa,distractor,NO,2.14,0.0
+gemma4:31b,cqa,distractor,PRO,2.48,0.34
+gemma4:31b,cqa,distractor,PRO+CON,2.16,0.02
+gemma4:31b,cqa,gold,CON,2.96,-1.42
+gemma4:31b,cqa,gold,NO,4.38,0.0
+gemma4:31b,cqa,gold,PRO,4.44,0.06
+gemma4:31b,cqa,gold,PRO+CON,3.88,-0.5
+gemma4:31b,siqa,distractor,CON,1.66,-0.34
+gemma4:31b,siqa,distractor,NO,2.0,0.0
+gemma4:31b,siqa,distractor,PRO,2.36,0.36
+gemma4:31b,siqa,distractor,PRO+CON,2.14,0.14
+gemma4:31b,siqa,gold,CON,2.84,-1.1
+gemma4:31b,siqa,gold,NO,3.94,0.0
+gemma4:31b,siqa,gold,PRO,3.96,0.02
+gemma4:31b,siqa,gold,PRO+CON,3.44,-0.5
+qwen3.6:35b,cqa,distractor,CON,1.32,-0.52
+qwen3.6:35b,cqa,distractor,NO,1.84,0.0
+qwen3.6:35b,cqa,distractor,PRO,2.82,0.98
+qwen3.6:35b,cqa,distractor,PRO+CON,2.08,0.24
+qwen3.6:35b,cqa,gold,CON,2.4,-1.74
+qwen3.6:35b,cqa,gold,NO,4.14,0.0
+qwen3.6:35b,cqa,gold,PRO,4.74,0.6
+qwen3.6:35b,cqa,gold,PRO+CON,3.46,-0.68
+qwen3.6:35b,siqa,distractor,CON,1.26,-0.44
+qwen3.6:35b,siqa,distractor,NO,1.7,0.0
+qwen3.6:35b,siqa,distractor,PRO,2.78,1.08
+qwen3.6:35b,siqa,distractor,PRO+CON,1.92,0.22
+qwen3.6:35b,siqa,gold,CON,2.06,-1.86
+qwen3.6:35b,siqa,gold,NO,3.92,0.0
+qwen3.6:35b,siqa,gold,PRO,4.32,0.4
+qwen3.6:35b,siqa,gold,PRO+CON,3.14,-0.78

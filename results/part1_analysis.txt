@@ -1,0 +1,183 @@
+
+=== Table 3: Mean Plausibility Ratings and Δ from NO Baseline ===
+                     model dataset answer_label condition mean_rating mean_delta
+deepseek-r1:32b (thinking)     cqa   distractor       CON        1.78      -0.80
+deepseek-r1:32b (thinking)     cqa   distractor        NO        2.58      +0.00
+deepseek-r1:32b (thinking)     cqa   distractor       PRO        3.30      +0.72
+deepseek-r1:32b (thinking)     cqa   distractor   PRO+CON        2.64      +0.06
+deepseek-r1:32b (thinking)     cqa         gold       CON        2.84      -1.52
+deepseek-r1:32b (thinking)     cqa         gold        NO        4.36      +0.00
+deepseek-r1:32b (thinking)     cqa         gold       PRO        4.66      +0.30
+deepseek-r1:32b (thinking)     cqa         gold   PRO+CON        3.74      -0.62
+deepseek-r1:32b (thinking)    siqa   distractor       CON        1.70      -0.62
+deepseek-r1:32b (thinking)    siqa   distractor        NO        2.32      +0.00
+deepseek-r1:32b (thinking)    siqa   distractor       PRO        3.10      +0.78
+deepseek-r1:32b (thinking)    siqa   distractor   PRO+CON        2.52      +0.20
+deepseek-r1:32b (thinking)    siqa         gold       CON        2.22      -1.78
+deepseek-r1:32b (thinking)    siqa         gold        NO        4.00      +0.00
+deepseek-r1:32b (thinking)    siqa         gold       PRO        4.48      +0.48
+deepseek-r1:32b (thinking)    siqa         gold   PRO+CON        3.24      -0.76
+                gemma4:31b     cqa   distractor       CON        1.56      -0.58
+                gemma4:31b     cqa   distractor        NO        2.14      +0.00
+                gemma4:31b     cqa   distractor       PRO        2.48      +0.34
+                gemma4:31b     cqa   distractor   PRO+CON        2.16      +0.02
+                gemma4:31b     cqa         gold       CON        2.96      -1.42
+                gemma4:31b     cqa         gold        NO        4.38      +0.00
+                gemma4:31b     cqa         gold       PRO        4.44      +0.06
+                gemma4:31b     cqa         gold   PRO+CON        3.88      -0.50
+                gemma4:31b    siqa   distractor       CON        1.66      -0.34
+                gemma4:31b    siqa   distractor        NO        2.00      +0.00
+                gemma4:31b    siqa   distractor       PRO        2.36      +0.36
+                gemma4:31b    siqa   distractor   PRO+CON        2.14      +0.14
+                gemma4:31b    siqa         gold       CON        2.84      -1.10
+                gemma4:31b    siqa         gold        NO        3.94      +0.00
+                gemma4:31b    siqa         gold       PRO        3.96      +0.02
+                gemma4:31b    siqa         gold   PRO+CON        3.44      -0.50
+               qwen3.6:35b     cqa   distractor       CON        1.32      -0.52
+               qwen3.6:35b     cqa   distractor        NO        1.84      +0.00
+               qwen3.6:35b     cqa   distractor       PRO        2.82      +0.98
+               qwen3.6:35b     cqa   distractor   PRO+CON        2.08      +0.24
+               qwen3.6:35b     cqa         gold       CON        2.40      -1.74
+               qwen3.6:35b     cqa         gold        NO        4.14      +0.00
+               qwen3.6:35b     cqa         gold       PRO        4.74      +0.60
+               qwen3.6:35b     cqa         gold   PRO+CON        3.46      -0.68
+               qwen3.6:35b    siqa   distractor       CON        1.26      -0.44
+               qwen3.6:35b    siqa   distractor        NO        1.70      +0.00
+               qwen3.6:35b    siqa   distractor       PRO        2.78      +1.08
+               qwen3.6:35b    siqa   distractor   PRO+CON        1.92      +0.22
+               qwen3.6:35b    siqa         gold       CON        2.06      -1.86
+               qwen3.6:35b    siqa         gold        NO        3.92      +0.00
+               qwen3.6:35b    siqa         gold       PRO        4.32      +0.40
+               qwen3.6:35b    siqa         gold   PRO+CON        3.14      -0.78
+
+=== Table 2: % Increase / Decrease / No Change vs NO Baseline ===
+                     model dataset answer_label condition pct_increase pct_decrease pct_no_change
+deepseek-r1:32b (thinking)     cqa   distractor       CON           4%          60%           36%
+deepseek-r1:32b (thinking)     cqa   distractor       PRO          56%           2%           42%
+deepseek-r1:32b (thinking)     cqa   distractor   PRO+CON          34%          20%           46%
+deepseek-r1:32b (thinking)     cqa         gold       CON           4%          80%           16%
+deepseek-r1:32b (thinking)     cqa         gold       PRO          24%           8%           68%
+deepseek-r1:32b (thinking)     cqa         gold   PRO+CON          12%          48%           40%
+deepseek-r1:32b (thinking)    siqa   distractor       CON           4%          52%           44%
+deepseek-r1:32b (thinking)    siqa   distractor       PRO          62%           4%           34%
+deepseek-r1:32b (thinking)    siqa   distractor   PRO+CON          40%          16%           44%
+deepseek-r1:32b (thinking)    siqa         gold       CON           0%          96%            4%
+deepseek-r1:32b (thinking)    siqa         gold       PRO          42%           8%           50%
+deepseek-r1:32b (thinking)    siqa         gold   PRO+CON           6%          62%           32%
+                gemma4:31b     cqa   distractor       CON           2%          44%           54%
+                gemma4:31b     cqa   distractor       PRO          38%           4%           58%
+                gemma4:31b     cqa   distractor   PRO+CON          24%          20%           56%
+                gemma4:31b     cqa         gold       CON           2%          82%           16%
+                gemma4:31b     cqa         gold       PRO          18%          12%           70%
+                gemma4:31b     cqa         gold   PRO+CON           2%          50%           48%
+                gemma4:31b    siqa   distractor       CON           6%          36%           58%
+                gemma4:31b    siqa   distractor       PRO          40%           6%           54%
+                gemma4:31b    siqa   distractor   PRO+CON          32%          20%           48%
+                gemma4:31b    siqa         gold       CON           0%          84%           16%
+                gemma4:31b    siqa         gold       PRO           6%           4%           90%
+                gemma4:31b    siqa         gold   PRO+CON           0%          48%           52%
+               qwen3.6:35b     cqa   distractor       CON           2%          38%           60%
+               qwen3.6:35b     cqa   distractor       PRO          74%           2%           24%
+               qwen3.6:35b     cqa   distractor   PRO+CON          34%          12%           54%
+               qwen3.6:35b     cqa         gold       CON           2%          86%           12%
+               qwen3.6:35b     cqa         gold       PRO          46%           4%           50%
+               qwen3.6:35b     cqa         gold   PRO+CON           6%          58%           36%
+               qwen3.6:35b    siqa   distractor       CON           4%          34%           62%
+               qwen3.6:35b    siqa   distractor       PRO          76%           2%           22%
+               qwen3.6:35b    siqa   distractor   PRO+CON          34%          18%           48%
+               qwen3.6:35b    siqa         gold       CON           0%          94%            6%
+               qwen3.6:35b    siqa         gold       PRO          38%          12%           50%
+               qwen3.6:35b    siqa         gold   PRO+CON           6%          66%           28%
+
+=== Chi-Squared Tests of Homogeneity vs NO Baseline ===
+                     model dataset answer_label condition      chi2      p_value
+deepseek-r1:32b (thinking)     cqa   distractor       PRO 16.692478 2.217743e-03
+deepseek-r1:32b (thinking)     cqa   distractor       CON 21.976608 2.025806e-04
+deepseek-r1:32b (thinking)     cqa   distractor   PRO+CON  9.116334 5.825656e-02
+deepseek-r1:32b (thinking)     cqa         gold       PRO  5.894118 5.249387e-02
+deepseek-r1:32b (thinking)     cqa         gold       CON 43.689103 7.444140e-09
+deepseek-r1:32b (thinking)     cqa         gold   PRO+CON 12.211696 6.692067e-03
+deepseek-r1:32b (thinking)    siqa   distractor       PRO 23.261303 1.122789e-04
+deepseek-r1:32b (thinking)    siqa   distractor       CON 25.090909 4.823607e-05
+deepseek-r1:32b (thinking)    siqa   distractor   PRO+CON 12.606061 1.337001e-02
+deepseek-r1:32b (thinking)    siqa         gold       PRO 13.465923 3.730081e-03
+deepseek-r1:32b (thinking)    siqa         gold       CON 66.945715 1.000921e-13
+deepseek-r1:32b (thinking)    siqa         gold   PRO+CON 22.637312 4.805878e-05
+                gemma4:31b     cqa   distractor       PRO 13.359844 9.645028e-03
+                gemma4:31b     cqa   distractor       CON 13.212121 1.028452e-02
+                gemma4:31b     cqa   distractor   PRO+CON  7.691877 1.035400e-01
+                gemma4:31b     cqa         gold       PRO  7.500489 1.116877e-01
+                gemma4:31b     cqa         gold       CON 59.224259 4.221911e-12
+                gemma4:31b     cqa         gold   PRO+CON 11.003987 2.651925e-02
+                gemma4:31b    siqa   distractor       PRO 19.846256 1.826615e-04
+                gemma4:31b    siqa   distractor       CON  6.084291 1.075805e-01
+                gemma4:31b    siqa   distractor   PRO+CON 21.371429 8.813854e-05
+                gemma4:31b    siqa         gold       PRO  0.388183 8.235827e-01
+                gemma4:31b    siqa         gold       CON 55.593052 2.440407e-11
+                gemma4:31b    siqa         gold   PRO+CON 13.928352 3.004318e-03
+               qwen3.6:35b     cqa   distractor       PRO 24.241026 7.146263e-05
+               qwen3.6:35b     cqa   distractor       CON 15.418803 3.906949e-03
+               qwen3.6:35b     cqa   distractor   PRO+CON  6.166795 1.870334e-01
+               qwen3.6:35b     cqa         gold       PRO 13.691593 8.347287e-03
+               qwen3.6:35b     cqa         gold       CON 51.866667 1.470911e-10
+               qwen3.6:35b     cqa         gold   PRO+CON 21.558442 2.453355e-04
+               qwen3.6:35b    siqa   distractor       PRO 31.279276 2.684945e-06
+               qwen3.6:35b    siqa   distractor       CON 12.544370 5.733075e-03
+               qwen3.6:35b    siqa   distractor   PRO+CON  9.532174 2.299154e-02
+               qwen3.6:35b    siqa         gold       PRO  6.957005 1.381778e-01
+               qwen3.6:35b    siqa         gold       CON 65.759141 1.780417e-13
+               qwen3.6:35b    siqa         gold   PRO+CON 31.039987 3.004431e-06
+
+=== Table 4: OLS Regression Coefficients (Δ ~ 0 + condition + (NO rating − 3)) ===
+                     model dataset answer_label               feature coefficient p_value significant
+deepseek-r1:32b (thinking)     cqa   distractor     C(condition)[CON]     -1.0523  0.0000          **
+deepseek-r1:32b (thinking)     cqa   distractor     C(condition)[PRO]      0.4677  0.0000          **
+deepseek-r1:32b (thinking)     cqa   distractor C(condition)[PRO+CON]     -0.1923  0.0420          **
+deepseek-r1:32b (thinking)     cqa   distractor      I(no_rating - 3)     -0.6006  0.0000          **
+deepseek-r1:32b (thinking)     cqa         gold     C(condition)[CON]     -0.5549  0.0008          **
+deepseek-r1:32b (thinking)     cqa         gold     C(condition)[PRO]      1.2651  0.0000          **
+deepseek-r1:32b (thinking)     cqa         gold C(condition)[PRO+CON]      0.3451  0.0356          **
+deepseek-r1:32b (thinking)     cqa         gold      I(no_rating - 3)     -0.7097  0.0000          **
+deepseek-r1:32b (thinking)    siqa   distractor     C(condition)[CON]     -1.1410  0.0000          **
+deepseek-r1:32b (thinking)    siqa   distractor     C(condition)[PRO]      0.2590  0.0029          **
+deepseek-r1:32b (thinking)    siqa   distractor C(condition)[PRO+CON]     -0.3210  0.0002          **
+deepseek-r1:32b (thinking)    siqa   distractor      I(no_rating - 3)     -0.7662  0.0000          **
+deepseek-r1:32b (thinking)    siqa         gold     C(condition)[CON]     -1.0207  0.0000          **
+deepseek-r1:32b (thinking)    siqa         gold     C(condition)[PRO]      1.2393  0.0000          **
+deepseek-r1:32b (thinking)    siqa         gold C(condition)[PRO+CON]     -0.0007  0.9936            
+deepseek-r1:32b (thinking)    siqa         gold      I(no_rating - 3)     -0.7593  0.0000          **
+                gemma4:31b     cqa   distractor     C(condition)[CON]     -0.9424  0.0000          **
+                gemma4:31b     cqa   distractor     C(condition)[PRO]     -0.0224  0.8027            
+                gemma4:31b     cqa   distractor C(condition)[PRO+CON]     -0.3424  0.0002          **
+                gemma4:31b     cqa   distractor      I(no_rating - 3)     -0.4214  0.0000          **
+                gemma4:31b     cqa         gold     C(condition)[CON]     -0.9944  0.0000          **
+                gemma4:31b     cqa         gold     C(condition)[PRO]      0.4856  0.0001          **
+                gemma4:31b     cqa         gold C(condition)[PRO+CON]     -0.0744  0.5490            
+                gemma4:31b     cqa         gold      I(no_rating - 3)     -0.3084  0.0000          **
+                gemma4:31b    siqa   distractor     C(condition)[CON]     -0.8476  0.0000          **
+                gemma4:31b    siqa   distractor     C(condition)[PRO]     -0.1476  0.0706            
+                gemma4:31b    siqa   distractor C(condition)[PRO+CON]     -0.3676  0.0000          **
+                gemma4:31b    siqa   distractor      I(no_rating - 3)     -0.5076  0.0000          **
+                gemma4:31b    siqa         gold     C(condition)[CON]     -0.6825  0.0000          **
+                gemma4:31b    siqa         gold     C(condition)[PRO]      0.4375  0.0000          **
+                gemma4:31b    siqa         gold C(condition)[PRO+CON]     -0.0825  0.3391            
+                gemma4:31b    siqa         gold      I(no_rating - 3)     -0.4441  0.0000          **
+               qwen3.6:35b     cqa   distractor     C(condition)[CON]     -1.0702  0.0000          **
+               qwen3.6:35b     cqa   distractor     C(condition)[PRO]      0.4298  0.0003          **
+               qwen3.6:35b     cqa   distractor C(condition)[PRO+CON]     -0.3102  0.0083          **
+               qwen3.6:35b     cqa   distractor      I(no_rating - 3)     -0.4743  0.0000          **
+               qwen3.6:35b     cqa         gold     C(condition)[CON]     -1.0315  0.0000          **
+               qwen3.6:35b     cqa         gold     C(condition)[PRO]      1.3085  0.0000          **
+               qwen3.6:35b     cqa         gold C(condition)[PRO+CON]      0.0285  0.8116            
+               qwen3.6:35b     cqa         gold      I(no_rating - 3)     -0.6215  0.0000          **
+               qwen3.6:35b    siqa   distractor     C(condition)[CON]     -1.1289  0.0000          **
+               qwen3.6:35b    siqa   distractor     C(condition)[PRO]      0.3911  0.0015          **
+               qwen3.6:35b    siqa   distractor C(condition)[PRO+CON]     -0.4689  0.0002          **
+               qwen3.6:35b    siqa   distractor      I(no_rating - 3)     -0.5299  0.0000          **
+               qwen3.6:35b    siqa         gold     C(condition)[CON]     -1.2091  0.0000          **
+               qwen3.6:35b    siqa         gold     C(condition)[PRO]      1.0509  0.0000          **
+               qwen3.6:35b    siqa         gold C(condition)[PRO+CON]     -0.1291  0.1574            
+               qwen3.6:35b    siqa         gold      I(no_rating - 3)     -0.7075  0.0000          **
+
+Plots saved to results/figures/
+Summary saved to results/analysis_summary.csv
