@@ -10,6 +10,9 @@ Usage:
 
     # Multiple models
     python run_pipeline.py --model qwen3:32b gemma4:31b --input data/prepared.csv --skip-rationale-gen
+
+    # Generate rationales only — save enriched CSV, skip rating
+    python run_pipeline.py --model gpt-oss:20b --input data/cyber_pairs.csv --rationale-only --output data/cyber_prepared.csv
 """
 
 import argparse
@@ -35,6 +38,15 @@ def load_input(path: str, skip_rationale_gen: bool) -> pd.DataFrame:
     if missing:
         raise ValueError(f"Input CSV missing columns: {missing}")
     return df
+
+
+def run_rationale_only(model: str, df: pd.DataFrame, output_path: str) -> str:
+    """Generate rationales and save enriched CSV; skip rating."""
+    os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
+    df_with_rationales = generate_rationales(df, model=model, temperature=1.0)
+    df_with_rationales.to_csv(output_path, index=False)
+    print(f"Saved → {output_path}")
+    return output_path
 
 
 def run(model: str, df: pd.DataFrame, output_dir: str, skip_rationale_gen: bool) -> str:
@@ -89,6 +101,11 @@ def main():
         help="Skip Step 1; input CSV must already have rationale_pro and rationale_con columns",
     )
     parser.add_argument(
+        "--rationale-only",
+        action="store_true",
+        help="Generate rationales only and save to --output path; skip rating",
+    )
+    parser.add_argument(
         "--list-models",
         action="store_true",
         help="Print locally available Ollama models and exit",
@@ -100,8 +117,17 @@ def main():
             print(m)
         return
 
+    if args.rationale_only and len(args.model) > 1:
+        raise ValueError("--rationale-only supports a single --model only")
+
     df = load_input(args.input, args.skip_rationale_gen)
     print(f"Loaded {len(df)} rows from {args.input}")
+
+    if args.rationale_only:
+        print(f"\n=== Rationale generation only: {args.model[0]} ===")
+        run_rationale_only(args.model[0], df, args.output)
+        return
+
     if args.skip_rationale_gen:
         print("Skipping rationale generation (pre-generated rationales found in input)")
 
