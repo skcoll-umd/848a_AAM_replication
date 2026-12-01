@@ -11,6 +11,7 @@ data/
   prepared.csv              Full replication set (200 rows — 50 SIQA + 50 CQA, gold + distractor)
   prepared_test.csv         10-question test subset (20 rows, for fast iteration)
   cyber_pairs.csv           Cybersecurity extension — 219 APT reports × 2 choices (438 rows)
+  cyber_prepared.csv        cyber_pairs.csv + gpt-oss:20b rationales (generated in Part 2 Step 1)
   cyber_extracted/          Structured JSON per report (public + gt), organized by G-code
 pipeline/                   Ollama client, rationale generation, plausibility rating
 prompts/                    Exact prompt templates from Palta et al. Appendix A
@@ -60,12 +61,27 @@ Uses pre-generated GPT-4o rationales from the paper. `--skip-rationale-gen` skip
 
 ### Part 2: Cybersecurity Extension
 
+Rationale generation is required (no pre-generated rationales). Run it as two steps.
+
+**Step 1 — Generate rationales** (once, using gpt-oss:20b):
+
 ```bash
-python run_pipeline.py --model qwen3.6:35b gemma4:31b deepseek-r1:32b \
-    --input data/cyber_pairs.csv
+ollama pull gpt-oss:20b
+python run_pipeline.py --model gpt-oss:20b \
+    --input data/cyber_pairs.csv \
+    --rationale-only \
+    --output data/cyber_prepared.csv
 ```
 
-Rationale generation is required here (no pre-generated rationales).
+Saves `data/cyber_prepared.csv` — same format as `prepared.csv`, with `rationale_pro` and `rationale_con` columns added.
+
+**Step 2 — Rate with the three models:**
+
+```bash
+python run_pipeline.py --model qwen3:32b gemma4:31b deepseek-r1:32b \
+    --input data/cyber_prepared.csv \
+    --skip-rationale-gen
+```
 
 ### Analysis
 
