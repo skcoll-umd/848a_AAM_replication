@@ -62,7 +62,7 @@ def rate_plausibility(
         }
 
         for condition, prompt in condition_prompts.items():
-            raw = generate(model, prompt, temperature=temperature, max_tokens=50, think=False)
+            raw = generate(model, prompt, temperature=temperature, max_tokens=None if model.startswith("deepseek-r1") else 50, think=None if model.startswith("deepseek-r1") else False)  # DeepSeek-R1 cannot answer within 50 tokens (0/800 in Part 1)
             rating = _parse_rating(raw)
             records.append(
                 {
