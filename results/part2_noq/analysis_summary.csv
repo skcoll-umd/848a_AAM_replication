@@ -1,0 +1,17 @@
+model,dataset,answer_label,condition,mean_rating,mean_delta
+gemma4:31b,cyber_noq,distractor,CON,1.9230769230769231,-1.1057692307692308
+gemma4:31b,cyber_noq,distractor,NO,3.0288461538461537,0.0
+gemma4:31b,cyber_noq,distractor,PRO,3.5625,0.5336538461538461
+gemma4:31b,cyber_noq,distractor,PRO+CON,2.8076923076923075,-0.22115384615384615
+gemma4:31b,cyber_noq,gold,CON,1.922705314009662,-1.2028985507246377
+gemma4:31b,cyber_noq,gold,NO,3.1256038647342996,0.0
+gemma4:31b,cyber_noq,gold,PRO,3.8019323671497585,0.6763285024154589
+gemma4:31b,cyber_noq,gold,PRO+CON,2.9033816425120773,-0.2222222222222222
+qwen3.6:35b,cyber_noq,distractor,CON,1.2019230769230769,-1.6682692307692308
+qwen3.6:35b,cyber_noq,distractor,NO,2.8701923076923075,0.0
+qwen3.6:35b,cyber_noq,distractor,PRO,4.418269230769231,1.5480769230769231
+qwen3.6:35b,cyber_noq,distractor,PRO+CON,2.639423076923077,-0.23076923076923078
+qwen3.6:35b,cyber_noq,gold,CON,1.3091787439613527,-1.8019323671497585
+qwen3.6:35b,cyber_noq,gold,NO,3.111111111111111,0.0
+qwen3.6:35b,cyber_noq,gold,PRO,4.521739130434782,1.4106280193236715
+qwen3.6:35b,cyber_noq,gold,PRO+CON,2.603864734299517,-0.5072463768115942

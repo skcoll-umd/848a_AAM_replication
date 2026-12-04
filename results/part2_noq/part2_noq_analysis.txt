@@ -1,0 +1,71 @@
+
+=== Table 3: Mean Plausibility Ratings and Δ from NO Baseline ===
+      model   dataset answer_label condition mean_rating mean_delta
+ gemma4:31b cyber_noq   distractor       CON        1.92      -1.11
+ gemma4:31b cyber_noq   distractor        NO        3.03      +0.00
+ gemma4:31b cyber_noq   distractor       PRO        3.56      +0.53
+ gemma4:31b cyber_noq   distractor   PRO+CON        2.81      -0.22
+ gemma4:31b cyber_noq         gold       CON        1.92      -1.20
+ gemma4:31b cyber_noq         gold        NO        3.13      +0.00
+ gemma4:31b cyber_noq         gold       PRO        3.80      +0.68
+ gemma4:31b cyber_noq         gold   PRO+CON        2.90      -0.22
+qwen3.6:35b cyber_noq   distractor       CON        1.20      -1.67
+qwen3.6:35b cyber_noq   distractor        NO        2.87      +0.00
+qwen3.6:35b cyber_noq   distractor       PRO        4.42      +1.55
+qwen3.6:35b cyber_noq   distractor   PRO+CON        2.64      -0.23
+qwen3.6:35b cyber_noq         gold       CON        1.31      -1.80
+qwen3.6:35b cyber_noq         gold        NO        3.11      +0.00
+qwen3.6:35b cyber_noq         gold       PRO        4.52      +1.41
+qwen3.6:35b cyber_noq         gold   PRO+CON        2.60      -0.51
+
+=== Table 2: % Increase / Decrease / No Change vs NO Baseline ===
+      model   dataset answer_label condition pct_increase pct_decrease pct_no_change
+ gemma4:31b cyber_noq   distractor       CON           0%          91%            9%
+ gemma4:31b cyber_noq   distractor       PRO          51%           1%           48%
+ gemma4:31b cyber_noq   distractor   PRO+CON           4%          26%           70%
+ gemma4:31b cyber_noq         gold       CON           1%          86%           12%
+ gemma4:31b cyber_noq         gold       PRO          53%           1%           46%
+ gemma4:31b cyber_noq         gold   PRO+CON          11%          37%           52%
+qwen3.6:35b cyber_noq   distractor       CON           4%          68%           28%
+qwen3.6:35b cyber_noq   distractor       PRO          74%           3%           22%
+qwen3.6:35b cyber_noq   distractor   PRO+CON          29%          43%           28%
+qwen3.6:35b cyber_noq         gold       CON           6%          69%           25%
+qwen3.6:35b cyber_noq         gold       PRO          69%           6%           25%
+qwen3.6:35b cyber_noq         gold   PRO+CON          23%          48%           29%
+
+=== Chi-Squared Tests of Homogeneity vs NO Baseline ===
+      model   dataset answer_label condition       chi2      p_value
+ gemma4:31b cyber_noq   distractor       PRO  87.987688 3.522649e-18
+ gemma4:31b cyber_noq   distractor       CON 339.689513 2.950945e-72
+ gemma4:31b cyber_noq   distractor   PRO+CON  40.489213 3.428687e-08
+ gemma4:31b cyber_noq         gold       PRO  71.604501 1.040290e-14
+ gemma4:31b cyber_noq         gold       CON 310.458515 6.005544e-66
+ gemma4:31b cyber_noq         gold   PRO+CON  98.057958 2.548042e-20
+qwen3.6:35b cyber_noq   distractor       PRO 166.293118 6.530472e-35
+qwen3.6:35b cyber_noq   distractor       CON 192.778636 1.340178e-40
+qwen3.6:35b cyber_noq   distractor   PRO+CON 123.763708 8.386441e-26
+qwen3.6:35b cyber_noq         gold       PRO 133.106081 8.433864e-28
+qwen3.6:35b cyber_noq         gold       CON 187.443679 1.877467e-39
+qwen3.6:35b cyber_noq         gold   PRO+CON 131.439122 1.916949e-27
+
+=== Table 4: OLS Regression Coefficients (Δ ~ 0 + condition + (NO rating − 3)) ===
+      model   dataset answer_label               feature coefficient p_value significant
+ gemma4:31b cyber_noq   distractor     C(condition)[CON]     -1.0878  0.0000          **
+ gemma4:31b cyber_noq   distractor     C(condition)[PRO]      0.5516  0.0000          **
+ gemma4:31b cyber_noq   distractor C(condition)[PRO+CON]     -0.2032  0.0000          **
+ gemma4:31b cyber_noq   distractor      I(no_rating - 3)     -0.6213  0.0000          **
+ gemma4:31b cyber_noq         gold     C(condition)[CON]     -1.1113  0.0000          **
+ gemma4:31b cyber_noq         gold     C(condition)[PRO]      0.7680  0.0000          **
+ gemma4:31b cyber_noq         gold C(condition)[PRO+CON]     -0.1306  0.0000          **
+ gemma4:31b cyber_noq         gold      I(no_rating - 3)     -0.7295  0.0000          **
+qwen3.6:35b cyber_noq   distractor     C(condition)[CON]     -1.7835  0.0000          **
+qwen3.6:35b cyber_noq   distractor     C(condition)[PRO]      1.4328  0.0000          **
+qwen3.6:35b cyber_noq   distractor C(condition)[PRO+CON]     -0.3460  0.0000          **
+qwen3.6:35b cyber_noq   distractor      I(no_rating - 3)     -0.8877  0.0000          **
+qwen3.6:35b cyber_noq         gold     C(condition)[CON]     -1.7061  0.0000          **
+qwen3.6:35b cyber_noq         gold     C(condition)[PRO]      1.5065  0.0000          **
+qwen3.6:35b cyber_noq         gold C(condition)[PRO+CON]     -0.4114  0.0000          **
+qwen3.6:35b cyber_noq         gold      I(no_rating - 3)     -0.8627  0.0000          **
+
+Plots saved to results/part2_noq/figures/
+Summary saved to results/part2_noq/analysis_summary.csv

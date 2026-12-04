@@ -20,6 +20,7 @@ results are always kept separate.
 """
 
 import os
+import sys
 import glob
 import pandas as pd
 import numpy as np
@@ -416,8 +417,10 @@ def plot_ratings(df: pd.DataFrame, output_dir: str) -> None:
 # ---------------------------------------------------------------------------
 
 def main() -> None:
-    # Load all model outputs from results/ — one CSV per model run
-    df = load_results("results/")
+    # Load all model outputs from a results folder (default results/) — one CSV per model run
+    # Usage: python analysis/analyze.py [results_dir]   e.g. results/part2/
+    results_dir = sys.argv[1] if len(sys.argv) > 1 else "results/"
+    df = load_results(results_dir)
 
     # Compute per-item deltas vs NO baseline (wide format, one row per item)
     delta_df = compute_deltas(df)
@@ -440,12 +443,14 @@ def main() -> None:
     print_table4(ols)
 
     # Figures 2/3: violin plots, one PNG per dataset
-    plot_ratings(df, "results/figures/")
-    print("\nPlots saved to results/figures/")
+    fig_dir = os.path.join(results_dir, "figures")
+    plot_ratings(df, fig_dir)
+    print(f"\nPlots saved to {fig_dir}/")
 
     # Save Table 3 as CSV for easy reference / sharing
-    t3.to_csv("results/analysis_summary.csv", index=False)
-    print("Summary saved to results/analysis_summary.csv")
+    summary_path = os.path.join(results_dir, "analysis_summary.csv")
+    t3.to_csv(summary_path, index=False)
+    print(f"Summary saved to {summary_path}")
 
 
 if __name__ == "__main__":
