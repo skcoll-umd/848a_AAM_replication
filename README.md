@@ -113,8 +113,6 @@ competing hypotheses.
 
 ## What Didn't Work / Limitations
 
-*[To be filled in after experiments complete — be honest here, this is explicitly graded.]*
-
 Known limitations going in:
 - **Rationale source mismatch:** replication uses GPT-4o-generated rationales rather than model-generated ones, which may underestimate sway for models whose own rationales are more persuasive to themselves.
 - **Cyber dataset imbalance:** FIN7 has only 7 usable reports vs. 56 for APT28; effects may be noisy for underrepresented actors.
