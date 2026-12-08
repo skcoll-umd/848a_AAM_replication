@@ -114,10 +114,13 @@ competing hypotheses.
 ## What Didn't Work / Limitations
 
 Known limitations going in:
-- **Rationale source mismatch:** replication uses GPT-4o-generated rationales rather than model-generated ones, which may underestimate sway for models whose own rationales are more persuasive to themselves.
-- **Cyber dataset imbalance:** FIN7 has only 7 usable reports vs. 56 for APT28; effects may be noisy for underrepresented actors.
-- **Distractor validity:** for single-nexus actors (Lazarus, menuPass, APT34, FIN7) distractors are chosen by TTP overlap rather than nation-state nexus — these may be less genuinely confusable than the Russian-actor pairs.
-- **No human baseline:** the paper tests both human and LLM raters; we test LLMs only. This matters especially for the cyber extension — APT attribution is hard enough that human analysts also disagree, but without a human baseline we cannot say whether LLM sway is larger or smaller than what a human analyst would show under the same rationale conditions.
+- **No human baseline for cyber:** the paper tests both human and LLM raters; we test LLMs only. Without human analysts rating the same reports under the same conditions, we cannot say whether LLM sway is larger or smaller than what a human analyst would show.
+- **Part 1 vs. Part 2 comparisons have multiple confounds:** argument writer changed (GPT-4o in Part 1, gpt-oss:20b in Part 2), reports are roughly 8× longer in cyber, and answer types differ. The larger effect sizes in Part 2 cannot be attributed to domain alone.
+- **DeepSeek-R1 protocol deviation:** reasoning on meant 0 of 800 ratings fit within the paper's 50-token reply limit in Part 1. We ran DeepSeek-R1 with a 4,096-token cap and reasoning on throughout; results are not directly comparable to the paper's DeepSeek settings.
+- **Distractor validity varies by actor:** for actors with no same-country alternatives (Lazarus, menuPass, APT34, FIN7) distractors are chosen by TTP overlap rather than nation-state — these may be less genuinely confusable than the Russian-actor pairs, where distractors are always another Russian group.
+- **Cyber dataset imbalance:** FIN7 has only 7 usable reports vs. 53 for APT28; effects for underrepresented actors may be noisier and harder to generalize.
+- **Data quality:** 10 reports dropped for leaked actor or malware names, 2 duplicate pairs merged, 2 answer labels manually flagged and corrected.
+- **Scale and replication:** models run at 4-bit quantization, single run per condition, no variance estimates across runs.
 
 ---
 
